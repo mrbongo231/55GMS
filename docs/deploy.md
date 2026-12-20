@@ -27,7 +27,10 @@ lock, then runs that commit's `deploy/deploy.sh`, which:
   `deploy/`, `.github/`, `test(s)/` and `*.md` changed, or the build output
   appeared or disappeared. Before reloading it boots the new code on port 8099
   (the preflight); if that fails, no live worker is touched;
-- checks `/` and `/s` on port 8080.
+- restarts epoxy-server if `deploy/epoxy-server.toml` changed and the
+  service is installed;
+- checks `/` and `/s` on port 8080, and that epoxy-server answers on 8091
+  once it is installed.
 
 If any step fails, the previous commit is put back and the workflow run goes
 red. Commits that only add or change games do not reload the app, so chat and
@@ -49,6 +52,7 @@ successful commit. Running it twice returns to where you started.
 - `/root/deploy/deploy.log`: full output of every deploy.
 - `/root/deploy/preflight.log`: output of the last preflight boot.
 - `pm2 logs 55gms`: the app.
+- `journalctl -u epoxy-server`: the Wisp server.
 
 To run a deploy by hand on the server:
 
@@ -98,6 +102,20 @@ copy in place.
 3. **catalogue** (`catalogue.js`) encodes every `.json` file in
    `assets/json/load/` (`g.json`, `apps.json`, `packs.json`) and fails unless
    decoding gives back the source. The other JSON files are left as they are.
+   Before the javascript stage, the same module gives each catalogue a random
+   file name for the build (`9a6988cf69ce1627.json`) and rewrites the
+   references in the top-level pages, `assets/js/*.js` and the built `misc/`
+   folders, so `g.json` never appears in a built page or request. The names go
+   in `manifest.json` (`catalogues`). After encoding, each catalogue is also
+   copied to every name a build in the last 8 days gave it (the live build's
+   names, plus its `catalogueAliases`, read from `dist/current/manifest.json`)
+   and the new manifest records them with their expiry in `catalogueAliases`.
+   Pages that are never rebuilt (the play page, the game pages) load app
+   scripts under a fixed `?v=`, which Cloudflare and browsers keep for a day
+   and may serve stale for a week, so such a script can name a catalogue from
+   many builds back; with one build of grace, the play page lost its cover and
+   tiles after the second deploy. After a build from before random names, the
+   plain names are kept the same way.
 4. **html** (`html.js`) works on the pages at the top level (`static/*.html`):
    obfuscates inline scripts, minifies the page and its inline CSS, then
    rewrites visible text, and the `alt`, `aria-label`, `title`, `placeholder`
@@ -105,9 +123,12 @@ copy in place.
    of `script`, `style`, `pre`, `textarea` and `template` are not encoded. It
    fails if a page's visible text is not the same before and after.
 5. **asset-version** (`asset-version.js`) rewrites references to
-   `/assets/....js` and `/assets/....css` so they carry `?v=<assetVersion>`,
-   replacing any query the source had. It fails unless every reference it
-   found ends up versioned.
+   `/assets/....js` and `/assets/....css` so they carry the build token in
+   their path (`/assets/v/<assetVersion>/...`), dropping any query string the
+   source had. Putting the token in the path gives query-stripping CDNs
+   (`*.b-cdn.net`) a fresh cache key per build. The movie pages' own files get
+   the same: `/misc/media/v/<assetVersion>/...`. It fails unless every reference
+   it found ends up versioned.
 
 Then `manifest.json` is written and `dist/current` is swapped. A stage that
 fails stops the build before the swap, so the previous build stays live.
@@ -130,7 +151,7 @@ files of one build.
 The key is inside each file, so this hides the titles from a text search or a
 content filter, not from someone who reads the decoder. There is no separate
 boot script carrying the key, although the design spec describes one. The
-browser decodes it in `readCatalogue`, which `games.js`, `apps.js`, `packs.js`
+browser decodes it in `readCatalogue`, which `games-list.js`, `apps.js`, `packs.js`
 and `loader-ui.js` each carry; it reads plain JSON as it is, so the same
 scripts work on the unbuilt sources. Anything new that fetches a catalogue
 needs the same decoder.
@@ -170,7 +191,7 @@ included, browsers fetch the pages' scripts and stylesheets again.
 
     dist/
       current -> builds/<id>         symlink, swapped by rename
-      builds/<id>/manifest.json      id, assetVersion, catalogueKey, routes
+      builds/<id>/manifest.json      id, assetVersion, catalogueKey, catalogues, catalogueAliases, routes
       builds/<id>/static/            the tree that is served
       builds/<id>/static/misc/<game> -> <repo>/static/misc/<game>
       builds/<id>/static/misc/media/  copied and obfuscated
@@ -202,6 +223,7 @@ The second command is what the CI `check` job runs after its own build. It
 compares `dist/current/static` with `static/` and exits non-zero, listing each
 problem, if:
 
+- a catalogue has no random name in `manifest.json`;
 - a catalogue file is not base64url, or a title from its source can be read in
   it (as it is, or after plain base64 decoding);
 - a word of a page's visible text can be read as raw text in the built page,
@@ -215,7 +237,8 @@ It proves text is hidden, not that the site works. For that, serve the build
 and look:
 
     PORT=8099 node .          # log line "Static: .../dist/current/static"
-    curl -s localhost:8099/assets/json/load/g.json | head -c 40   # no "[" or "{"
+    G=$(node -p 'require("./dist/current/manifest.json").catalogues["g.json"]')
+    curl -s localhost:8099/assets/json/load/$G | head -c 40       # no "[" or "{"
     curl -s localhost:8099/ | grep -c '&#'                         # at least 1
 
 Then open `/`, `/g`, `/a` and `/s` in a browser: the catalogues must list and
@@ -251,9 +274,23 @@ from this page (the boot script, for one), the code and this page are right.
 - Repository secrets: `DEPLOY_SSH_KEY` (private key), `DEPLOY_HOST`,
   `DEPLOY_KNOWN_HOSTS` (output of `ssh-keyscan -t ed25519 <host>`).
 - pm2 is started with `pm2 start ecosystem.config.cjs && pm2 save`.
+- epoxy-server, the Wisp server: `bash deploy/setup-epoxy.sh` builds and
+  installs it as the `epoxy-server` service; Caddy and `.env` then need the
+  steps in docs/proxy-stack.md ("Switching production over"). Once its unit
+  exists, every deploy's health check also expects it to answer on port
+  8091, and a deploy that changes `deploy/epoxy-server.toml` restarts it.
+- DNS: the server runs unbound on `127.0.0.1:53`, a cache that forwards to
+  Cloudflare and Google (`deploy/unbound.conf`, installed by hand at
+  `/etc/unbound/unbound.conf.d/55gms-forward.conf`). `/etc/resolv.conf` names
+  it, then 1.1.1.1, and is locked with `chattr +i` so DHCP cannot put back
+  netcup's resolvers, which took ~100 ms per lookup with nothing cached.
+  epoxy-server is pointed at the same two in its config. Deploys never touch
+  either file.
 
 ## Custom domains
 
-Caddy's catch-all block proxies every hostname to `localhost:8080` and issues
+Caddy's catch-all block proxies every hostname to `localhost:8080`, except
+the Wisp paths (`/api/live/`, `/wisp/`), which go to epoxy-server on
+`127.0.0.1:8091` (docs/proxy-stack.md, "Wisp server"), and issues
 certificates on demand. Deploys never touch Caddy; they only need port 8080
 to keep answering, which the rolling reload does.

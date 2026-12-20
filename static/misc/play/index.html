@@ -13,18 +13,19 @@
             document.documentElement.dataset.theme = allowedThemes.includes(theme) ? theme : "legacy";
         })();
     </script>
-    <link rel="stylesheet" type="text/css" href="/assets/css/style.css?v=5" />
-    <link rel="stylesheet" href="/assets/css/nav.css?v=5" />
+    <link rel="stylesheet" type="text/css" href="/assets/css/style.css?v=6" />
+    <link rel="stylesheet" href="/assets/css/nav.css?v=7" />
     <title>Google</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="author" content="Rednotsus" />
     <meta http-equiv="Cache-control" content="public">
     <meta charset="utf-8">
+    <script src="/assets/js/swap.js?v=7"></script>
 
-    <link rel="stylesheet" href="/assets/css/gameframe.css?v=13" />
-    <script src="/assets/js/script.js?v=31"></script>
+    <link rel="stylesheet" href="/assets/css/gameframe.css?v=15" />
+    <script src="/assets/js/script.js?v=41"></script>
 
-    <script src="/assets/js/cloud-saves.js?v=7"></script>
+    <script src="/assets/js/cloud-saves.js?v=14"></script>
 </head>
 
 <body>
@@ -33,6 +34,7 @@
             <a id="nav-title" href="/">Reds Exploit Corner</a>
             <a href="/g"><i class="fa-solid fa-gamepad">&nbsp;</i>Games</a>
             <a href="/a"><i class="fa-solid fa-box-archive">&nbsp;</i>Apps</a>
+            <a href="/music"><i class="fa-solid fa-music">&nbsp;</i>Music</a>
             <a href="/-"><i class="fa-solid fa-tv">&nbsp;</i>Media</a>
             <a href="/s"><i class="fa-solid fa-gears">&nbsp;</i>Settings</a>
             <a href="/chat"><i class="fa-solid fa-comments">&nbsp;</i></a>
@@ -59,6 +61,7 @@
                     </div>
                 </div>
                 <div class="right">
+                    <button type="button" class="savebtn" id="savebtn" hidden><i class="fa-solid fa-cloud" aria-hidden="true"></i><span class="savebtn-label">Save</span></button>
                     <i class="fa-solid fa-rotate-right reloadbtn" id="reloadbtn"></i>
                     <i class="fa-solid fa-expand fullscreenbtn" onclick="fullscreen();"></i>
                 </div>
@@ -93,7 +96,7 @@
             titleElement.textContent = title;
             byTextElement.textContent = 'By ' + author;
             // game-page.js shows the game's cover from the catalogue, or this.
-            gameIconElement.dataset.fallback = `https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/${encodeURIComponent(folder)}/img.webp`;
+            gameIconElement.dataset.fallback = `https://cdn.jsdelivr.net/gh/55gms/assets@1897230c06c50338f1263fc1d6f8c448f7e0aae9/misc/${encodeURIComponent(folder)}/img.webp`;
             gameIconElement.alt = title;
 
             // Only game documents: nothing outside /misc/, and not this page.
@@ -104,8 +107,15 @@
                 frame.pathname.startsWith('/misc/play/')
             ) return;
             iframeElement.dataset.src = frame.pathname + frame.search;
+            // Marks the frame for 55GMS Ads, whose ads.js answers rewarded
+            // ad requests only from it, under the game id cloud saves use.
+            const gameId = window.GMSSaves && GMSSaves.gameIdFromLocation(frame.pathname, frame.search);
+            if (gameId) iframeElement.dataset.gmsGame = gameId;
             if (window.GMSSaves) GMSSaves.launch(iframeElement);
             else iframeElement.src = iframeElement.dataset.src;
+            // Swapped away (swap.js): stop watching this game's save.
+            if (window.GMSPage && window.GMSSaves && GMSSaves.detach)
+                GMSPage.onLeave(() => GMSSaves.detach());
         })();
     </script>
     </div>
@@ -131,7 +141,8 @@
         reloadbtn.onclick = reload;
     </script>
 
-    <script src="/assets/js/game-page.js?v=13"></script>
+    <script src="/assets/js/game-page.js?v=14"></script>
+    <script src="/assets/js/save-status.js?v=1"></script>
     <script src="/assets/js/hover-preview.js?v=1" defer></script>
 </body>
 

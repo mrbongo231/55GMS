@@ -1,4 +1,9 @@
-import { initDatabase } from "./models/index.js";
+import { initDatabase, sequelize } from "./models/index.js";
+import { ensureOneV1Schema } from "./services/onev1Schema.js";
+import { ensureDigdigSchema } from "./services/digdigSchema.js";
+import { ensureMusicLibrarySchema } from "./services/music/librarySchema.js";
+import { ensureKrillionPartySchema } from "./services/krillionPartySchema.js";
+import { ensureRetentionSchedule } from "./services/retentionSchedule.js";
 
 async function setupDatabase() {
   try {
@@ -7,6 +12,12 @@ async function setupDatabase() {
       sync: true,
       alter: process.env.DB_SYNC_ALTER === "true",
     });
+    // Tables without a model, created in raw SQL.
+    await ensureOneV1Schema(sequelize);
+    await ensureDigdigSchema(sequelize);
+    await ensureMusicLibrarySchema(sequelize);
+    await ensureKrillionPartySchema(sequelize);
+    await ensureRetentionSchedule();
     console.log("✅ Database setup completed successfully!");
     process.exit(0);
   } catch (error) {

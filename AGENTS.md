@@ -19,23 +19,22 @@ No build step — the project uses ES6 modules served directly by Node.js.
 Copy `EXAMPLE.env` to `.env` and fill in:
 
 ```
-API_KEY=
 POSTGRES_URL=postgresql://username:password@localhost:5432/55gms_chat
 workerAUTH=your_worker_auth_token
 PORT=8080
 ```
 
-A running PostgreSQL instance is required. Run `node setup-db.js` after configuring `POSTGRES_URL` to create schema.
+Every value is optional: with none set, the server runs without accounts and chat. For those, run PostgreSQL and `node setup-db.js` after configuring `POSTGRES_URL`. The full guide is `docs/setup.md`.
 
 ## Architecture
 
-**55GMS** is an unblocked-games/proxy site with a real-time chat system. The server is a single Express + Socket.IO app (`index.js`).
+**55GMS** is an unblocked-games/proxy site with a real-time chat system. The server is a single Fastify + Socket.IO app (`index.js`).
 
 ### Backend layout
 
 | Path                     | Purpose                                                                                           |
 | ------------------------ | ------------------------------------------------------------------------------------------------- |
-| `index.js`               | Server entry point — Express routes, Socket.IO events, static file serving                        |
+| `index.js`               | Server entry point — Fastify routes, Socket.IO events, static file serving                        |
 | `config/database.js`     | Sequelize PostgreSQL connection (pool: max 10)                                                    |
 | `models/`                | Sequelize ORM models: `Chat`, `Message`, `ChatMember`, `Friend`, `UserStatus`, `User`, `UserSave` |
 | `routes/auth.js`         | Login/signup, the handle check and the signup captcha challenge                                   |
@@ -95,6 +94,8 @@ Use relative asset paths inside the game page (`index.js`, `main.js`, `data/file
 jsDelivr serves the [55gms/assets](https://github.com/55gms/assets) repo. This repo keeps only the game pages under `static/misc/`; every other game file lives in that repo's `misc/<folder>/` and must be committed there, not here. A `/misc/` file requested from this server that is not on disk is relayed from the mirror (`utils/gameAssets.js`), but files over jsDelivr's size limit cannot be. The page itself (`index.html`) is always served by this server, since jsDelivr serves HTML as plain text.
 
 Load `/assets/js/cdn-compat.js` before the `<base>` when a game starts Workers or draws images into WebGL or a canvas: it starts cross-origin Workers through a same-origin blob and requests CDN images and media with CORS so they do not taint the canvas.
+
+Flash games play in Flint, 55GMS's own Flash player, not Ruffle or WAFlash: a Flash page loads `flint.js` from `https://cdn.jsdelivr.net/gh/55gms/assets@<commit>/lib/flint/<version>/` and calls `mount(<div>, { swf, gameId })`. Copy the import from an existing Flash page such as `static/misc/riddleschool/index.html`.
 
 Before relying on jsDelivr, verify the actual game assets work there. jsDelivr/GitHub has practical file-size limits; individual files around 25 MB or larger may fail, be blocked, or behave inconsistently. Check large assets with `curl -I` or range requests before assuming they will load.
 

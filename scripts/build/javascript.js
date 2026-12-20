@@ -2,6 +2,7 @@ import { readdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { minify } from "terser";
 import JavaScriptObfuscator from "javascript-obfuscator";
+import { parse } from "acorn";
 import { existsSync } from "node:fs";
 import { JS_SKIP, SERIALIZED_FN_SCRIPTS, walkFiles } from "./util.js";
 import { BUILT_MISC } from "./prepare.js";
@@ -57,6 +58,84 @@ function serializedFnObfuscatorOptions(prefix) {
 
 export { obfuscatorOptions, serializedFnObfuscatorOptions };
 
+// Rewrites `fn?.(a)` as the equivalent `fn?.call(void 0,a)`. Control-flow
+// flattening moves calls into helpers it shares between calls with the same
+// number of arguments, without looking at `?.`: a helper first made for a plain
+// call loses the check, and calling a missing callback throws. Which calls
+// share a helper is random, so it breaks in some builds and not in others.
+// Method calls (`a.b?.()`, `a?.b()`) are never moved and stay as they are.
+function lowerOptionalCalls(code) {
+  const edits = [];
+  const visit = (node) => {
+    if (Array.isArray(node)) return node.forEach(visit);
+    if (typeof node?.type !== "string") return;
+    if (
+      node.type === "CallExpression" &&
+      node.optional &&
+      node.callee.type !== "MemberExpression"
+    ) {
+      const start = code.indexOf("?.", node.callee.end);
+      const end = code.indexOf("(", start) + 1;
+      const call = node.arguments.length ? "?.call(void 0," : "?.call(void 0";
+      edits.push({ start, end, call });
+    }
+    Object.values(node).forEach(visit);
+  };
+  visit(
+    parse(code, {
+      ecmaVersion: "latest",
+      allowAwaitOutsideFunction: true,
+      allowImportExportEverywhere: true,
+      allowReturnOutsideFunction: true,
+    }),
+  );
+  // Last first, so the earlier offsets stay valid.
+  edits.sort((a, b) => b.start - a.start);
+  for (const { start, end, call } of edits)
+    code = code.slice(0, start) + call + code.slice(end);
+  return code;
+}
+
+// The obfuscator adds helpers of its own at the top of a script, some of them
+// `const`. swap.js runs a page's scripts again on every visit in one document,
+// and a top-level const cannot be declared twice: the second visit threw, and
+// the page stayed empty. As `var` they can. Only the names the obfuscator made
+// (`<prefix>0x...`) are changed; the source's own declarations are not.
+function redeclarableHelpers(code, prefix) {
+  const edits = [];
+  const tree = parse(code, {
+    ecmaVersion: "latest",
+    allowAwaitOutsideFunction: true,
+    allowImportExportEverywhere: true,
+    allowReturnOutsideFunction: true,
+  });
+  for (const node of tree.body) {
+    if (
+      node.type === "VariableDeclaration" &&
+      node.kind !== "var" &&
+      node.declarations.every(
+        ({ id }) =>
+          id.type === "Identifier" && id.name.startsWith(`${prefix}0x`),
+      )
+    )
+      edits.push(node);
+  }
+  for (const { start, kind } of edits.reverse())
+    code = code.slice(0, start) + "var" + code.slice(start + kind.length);
+  return code;
+}
+
+// Every script the build obfuscates, inline ones included, goes through here.
+export function obfuscate(code, options) {
+  return redeclarableHelpers(
+    JavaScriptObfuscator.obfuscate(
+      lowerOptionalCalls(code),
+      options,
+    ).getObfuscatedCode(),
+    options.identifiersPrefix,
+  );
+}
+
 // Most app scripts are classic scripts, but a few (unity-cdn-loader.js and
 // unity-cdn-assets.js, loaded with type="module" by game pages) are ES
 // modules. A file is parsed as a classic script first, so its top-level names
@@ -101,7 +180,7 @@ async function obfuscateFile(file) {
   const options = SERIALIZED_FN_SCRIPTS.has(name)
     ? serializedFnObfuscatorOptions(prefix)
     : obfuscatorOptions(prefix);
-  const out = JavaScriptObfuscator.obfuscate(code, options).getObfuscatedCode();
+  const out = obfuscate(code, options);
   // A module's import/export statements and top-level await must survive,
   // or the pages that load it with type="module" would break.
   if (isModule) assertModuleSyntax(out, name);

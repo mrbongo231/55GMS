@@ -14,13 +14,19 @@
   {
     "name": "1 on 1 Soccer",
     "url": "/misc/play/?title=1%20on%201%20Soccer&author=Jayden%20Shin&link=flash/index.html%3Fswf%3D1on1soccer.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/1o1.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/1o1.webp",
     "usesProxy": false
   },
   {
     "name": "2Doom",
     "url": "/misc/play/?title=2Doom&author=Damien%20Mayance&link=2doom",
     "image": "/img/games/2doom.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "8 Ball Pool",
+    "author": "55GMS",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@1897230c06c50338f1263fc1d6f8c448f7e0aae9/misc/eight-ball-pool/img.webp",
     "usesProxy": false
   },
   {
@@ -65,7 +71,7 @@
   {
     "name": "Adventure Capitalist",
     "url": "/misc/play/?title=Adventure%20Capitalist&author=Hyper%20Hippo&link=adventure-capitalist",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/adventure-capitalist/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/adventure-capitalist/img.webp",
     "usesProxy": false
   },
   {
@@ -127,7 +133,7 @@
   },
   {
     "name": "Bacon May Die",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/bacon-may-die/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/bacon-may-die/img.webp",
     "preview": "/img/videos/preview/baconmaydie.mp4",
     "usesProxy": false,
     "author": "SnoutUp"
@@ -150,6 +156,7 @@
     "name": "Bad Ice Cream 3",
     "url": "/misc/play/?title=Bad%20Ice%20Cream%203&author=Nitrome&link=badicecream3",
     "image": "https://cdn.jsdelivr.net/gh/55gms/assets@86dba3822eb145dd1780438a918249e111dc9cae/misc/badicecream3/img.webp",
+    "preview": "/img/videos/preview/badicecream3.mp4",
     "usesProxy": false
   },
   {
@@ -182,32 +189,32 @@
   {
     "name": "Bloons TD",
     "url": "/misc/play/?title=Bloons%20TD&author=Ninja%20Kiwi&link=flash/index.html%3Fswf%3Dbloonstd1.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/btd.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/btd.webp",
     "preview": "/img/videos/preview/bloonstd.mp4",
     "usesProxy": false
   },
   {
     "name": "Bloons TD 2",
     "url": "/misc/play/?title=Bloons%20TD%202&author=Ninja%20Kiwi&link=flash/index.html%3Fswf%3Dbloons-tower-defense-2.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/btd2.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/btd2.webp",
     "usesProxy": false
   },
   {
     "name": "Bloons TD 3",
     "url": "/misc/play/?title=Bloons%20TD%203&author=Ninja%20Kiwi&link=flash/index.html%3Fswf%3Dbloonstd3.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/btd3.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/btd3.webp",
     "usesProxy": false
   },
   {
     "name": "Bloons TD 4",
     "url": "/misc/play/?title=Bloons%20TD%204&author=Ninja%20Kiwi&link=flash/gfiles/btd4",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/btd4.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/btd4.webp",
     "usesProxy": false
   },
   {
     "name": "Bloxrz",
     "url": "/misc/play/?title=Bloxrz&author=Damien%20Clarke&link=bloxrz",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ebf9186ef591082d1704bdb3a8a834263b164368/misc/bloxrz/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/bloxrz/img.webp",
     "usesProxy": false
   },
   {
@@ -245,7 +252,7 @@
   {
     "name": "Cubefield",
     "url": "/misc/play/?title=Cubefield&author=Nils%20Asejevs&link=flash/index.html%3Fswf%3Dcubefield.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/cubefield.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/cubefield.webp",
     "usesProxy": false
   },
   {
@@ -291,7 +298,7 @@
   },
   {
     "name": "Getting Over It",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/gettingoverit/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a7f85bca72abc7c82cfbe40a19b3ed9fba4419dd/misc/gettingoverit/img.webp",
     "author": "Bennett Foddy",
     "usesProxy": false
   },
@@ -322,7 +329,7 @@
   },
   {
     "name": "Jelly Drift",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@86dba3822eb145dd1780438a918249e111dc9cae/misc/jellydrift/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a7f85bca72abc7c82cfbe40a19b3ed9fba4419dd/misc/jellydrift/img.webp",
     "author": "Dani",
     "usesProxy": false
   },
@@ -413,28 +420,28 @@
   {
     "name": "Duck Life",
     "url": "/misc/play/?title=Duck%20Life&author=Wix%20Games&link=flash/index.html%3Fswf%3Dduck-life.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/dl.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/dl.webp",
     "preview": "/img/videos/preview/ducklife.mp4",
     "usesProxy": false
   },
   {
     "name": "Duck Life 2",
     "url": "/misc/play/?title=Duck%20Life%202&author=Wix%20Games&link=flash/index.html%3Fswf%3Dduck-life-2.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/dl2.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/dl2.webp",
     "preview": "/img/videos/preview/ducklife2.mp4",
     "usesProxy": false
   },
   {
     "name": "Duck Life 3",
     "url": "/misc/play/?title=Duck%20Life%203&author=Wix%20Games&link=flash/index.html%3Fswf%3Dduck-life-3.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/dl3.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/dl3.webp",
     "preview": "/img/videos/preview/ducklife3.mp4",
     "usesProxy": false
   },
   {
     "name": "Duck Life 4",
     "url": "/misc/play/?title=Duck%20Life%204&author=Wix%20Games&link=flash/index.html%3Fswf%3Dduck-life-4.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/dl4.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/dl4.webp",
     "usesProxy": false
   },
   {
@@ -484,13 +491,13 @@
   {
     "name": "FancyPants Adventure",
     "url": "/misc/play/?title=FancyPants%20Adventure&author=Brad%20Borne&link=flash/index.html%3Fswf%3Dfancypantsadventure.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/fpa.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/fpa.webp",
     "usesProxy": false
   },
   {
     "name": "FancyPants Adventure 2",
     "url": "/misc/play/?title=FancyPants%20Adventure%202&author=Brad%20Borne&link=flash/index.html%3Fswf%3Dfancy-pants-adventure2.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/fpa2.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/fpa2.webp",
     "usesProxy": false
   },
   {
@@ -507,7 +514,7 @@
   },
   {
     "name": "FNAF",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/fnaf/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@455df8eac143cc0685e45b9f002852b38c7daddb/misc/fnaf/img.webp",
     "author": "Telltale Games",
     "usesProxy": false
   },
@@ -568,19 +575,19 @@
   {
     "name": "Escape Road",
     "url": "/misc/play/?title=Escape Road&author=AZ Games&link=escaperoad",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/escaperoad/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/escaperoad/img.webp",
     "usesProxy": false
   },
   {
     "name": "Escape Road 2",
     "author": "AZ Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/escaperoad2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a7f85bca72abc7c82cfbe40a19b3ed9fba4419dd/misc/escaperoad2/img.webp",
     "usesProxy": false
   },
   {
     "name": "Escape Road City 2",
     "author": "AZ Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/escaperoadcity2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@93660fe9a425afe4366f71a24c2b92b1c37f832d/misc/escaperoadcity2/img.webp",
     "usesProxy": false
   },
   {
@@ -632,13 +639,13 @@
   {
     "name": "Gun Mayhem 2",
     "url": "/misc/flash/index.html?swf=gmayhem2.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/gm2.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/gm2.webp",
     "usesProxy": false
   },
   {
     "name": "Gun Mayhem 3",
     "url": "/misc/flash/index.html?swf=gun-mayhem-3.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/gm3.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/gm3.webp",
     "usesProxy": false
   },
   {
@@ -656,7 +663,7 @@
   {
     "name": "Five Nights at Epstien's",
     "author": "Evan Productions",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/fnae/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/fnae/img.webp",
     "usesProxy": false
   },
   {
@@ -692,7 +699,7 @@
   {
     "name": "Swingo",
     "url": "/misc/play/?title=Swingo&author=Blumgi&link=swingo",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/swingo/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/swingo/img.webp",
     "preview": "/img/videos/preview/swingo.mp4",
     "usesProxy": false
   },
@@ -705,43 +712,43 @@
   {
     "name": "Hobo",
     "url": "/misc/play/?title=Hobo&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 2",
     "url": "/misc/play/?title=Hobo%202&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-2.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo2.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo2.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 3",
     "url": "/misc/play/?title=Hobo%203&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-3.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo3.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo3.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 4",
     "url": "/misc/play/?title=Hobo%204&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-4.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo4.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo4.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 5",
     "url": "/misc/play/?title=Hobo%205&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-5.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo5.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo5.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 6",
     "url": "/misc/play/?title=Hobo%206&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-6.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo6.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo6.webp",
     "usesProxy": false
   },
   {
     "name": "Hobo 7",
     "url": "/misc/play/?title=Hobo%207&author=SeethingSwarm&link=flash/index.html%3Fswf%3Dhobo-7.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/hobo7.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/hobo7.webp",
     "usesProxy": false
   },
   {
@@ -940,13 +947,13 @@
   },
   {
     "name": "MK48.io",
-    "url": "https://mk48.io/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/mk48/img.webp",
-    "usesProxy": true
+    "author": "Softbear",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a6189fcbc3f79635cd33b76383ed51f634c800f8/misc/mk48/img.webp",
+    "usesProxy": false
   },
   {
     "name": "Monkey Mart",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/monkey-mart/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/monkey-mart/img.webp",
     "preview": "/img/videos/preview/monkeymart.mp4",
     "usesProxy": false,
     "author": "TinyDobbins"
@@ -1066,80 +1073,92 @@
   {
     "name": "Papas Burgeria",
     "url": "/misc/play/?title=Papas%20Burgeria&author=Flipline%20Studios&link=papas/papas-burgeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-burgeria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-burgeria/img.webp",
+    "preview": "/img/videos/preview/papasburgeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Cupcakeria",
     "url": "/misc/play/?title=Papas%20Cupcakeria&author=Flipline%20Studios&link=papas/papas-cupcakeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-cupcakeria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-cupcakeria/img.webp",
+    "preview": "/img/videos/preview/papascupcakeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Donuteria",
     "url": "/misc/play/?title=Papas%20Donuteria&author=Flipline%20Studios&link=papas/papas-donuteria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-donuteria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-donuteria/img.webp",
+    "preview": "/img/videos/preview/papasdonuteria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Freezeria",
     "url": "/misc/play/?title=Papas%20Freezeria&author=Flipline%20Studios&link=papas/papas-freezeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-freezeria/img.webp?v=1",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-freezeria/img.webp?v=1",
     "preview": "/img/videos/preview/papasfreezeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Hot Doggeria",
     "url": "/misc/play/?title=Papas%20Hot%20Doggeria&author=Flipline%20Studios&link=papas/papas-hot-doggeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-hot-doggeria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-hot-doggeria/img.webp",
+    "preview": "/img/videos/preview/papashotdoggeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Pancakeria",
     "url": "/misc/play/?title=Papas%20Pancakeria&author=Flipline%20Studios&link=papas/papas-pancakeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-pancakeria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-pancakeria/img.webp",
+    "preview": "/img/videos/preview/papaspancakeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Pasteria",
     "url": "/misc/play/?title=Papas%20Pasteria&author=Flipline%20Studios&link=papas/papas-pastaria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-pastaria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-pastaria/img.webp",
+    "preview": "/img/videos/preview/papaspastaria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Pizzaria",
     "url": "/misc/play/?title=Papas%20Pizzaria&author=Flipline%20Studios&link=papas/papas-pizzaria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-pizzaria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-pizzaria/img.webp",
+    "preview": "/img/videos/preview/papaspizzeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Scooperia",
     "url": "/misc/play/?title=Papas%20Scooperia&author=Flipline%20Studios&link=papas/papas-scooperia",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-scooperia/img.webp?v=1",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-scooperia/img.webp?v=1",
+    "preview": "/img/videos/preview/papasscooperia.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Sushiria",
     "url": "/misc/play/?title=Papas%20Sushiria&author=Flipline%20Studios&link=papas/papas-sushiria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-sushiria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-sushiria/img.webp",
+    "preview": "/img/videos/preview/papassushiria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Taco Mia",
     "url": "/misc/play/?title=Papas%20Taco%20Mia&author=Flipline%20Studios&link=papas/papas-taco-mia",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-taco-mia/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-taco-mia/img.webp",
+    "preview": "/img/videos/preview/papastacomia.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Wingeria",
     "url": "/misc/play/?title=Papas%20Wingeria&author=Flipline%20Studios&link=papas/papas-wingeria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-wingeria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-wingeria/img.webp",
+    "preview": "/img/videos/preview/papaswingeria.mp4",
     "usesProxy": false
   },
   {
     "name": "Papas Cheeseria",
     "url": "/misc/play/?title=Papas%20Cheeseria&author=Flipline%20Studios&link=papas/papas-cheeseria",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/papas/papas-cheeseria/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/papas/papas-cheeseria/img.webp",
+    "preview": "/img/videos/preview/papascheeseria.mp4",
     "usesProxy": false
   },
   {
@@ -1232,7 +1251,7 @@
   {
     "name": "Brawl Simulator 3D",
     "author": "Supercell",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/brawl/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a814b93ade232a69efe625e3adc2b18e22087f81/misc/brawl/img.webp",
     "usesProxy": false
   },
   {
@@ -1255,15 +1274,15 @@
     "usesProxy": false
   },
   {
-    "name": "Poker",
-    "url": "https://www.247freepoker.com/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/poker/poker.webp",
-    "usesProxy": true
+    "name": "Texas Holdem Poker",
+    "author": "55GMS",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@347207e8f0fc0087ead94d89634dd129a8ba38de/misc/texas-holdem-poker/cover.webp",
+    "usesProxy": false
   },
   {
     "name": "Raft Wars",
     "author": "Martijn Kunst",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/raft-wars/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/raft-wars/img.webp",
     "preview": "/img/videos/preview/raftwars.mp4",
     "usesProxy": false
   },
@@ -1304,13 +1323,13 @@
   {
     "name": "Bank Robbery 2",
     "url": "/misc/play/?title=Bank Robbery 2&link=bankrob2&author=justaliendev",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/bankrob2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/bankrob2/img.webp",
     "usesProxy": false
   },
   {
     "name": "Raft Wars 2",
     "author": "Martijn Kunst",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/raft-wars-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/raft-wars-2/img.webp",
     "preview": "/img/videos/preview/raftwars2.mp4",
     "usesProxy": false
   },
@@ -1479,7 +1498,7 @@
   {
     "name": "Run 3",
     "url": "/misc/play/?title=Run 3&author=Joseph Cloutier&link=run3",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/run3/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/run3/img.webp",
     "preview": "/img/videos/preview/run3.mp4",
     "usesProxy": false
   },
@@ -1504,15 +1523,15 @@
   },
   {
     "name": "Ships 3D",
-    "url": "https://yp3d.com/ships3d/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/ships/img.webp",
-    "usesProxy": true
+    "author": "yp3d",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a6189fcbc3f79635cd33b76383ed51f634c800f8/misc/ships/img.webp",
+    "usesProxy": false
   },
   {
-    "name": "Skribble.IO",
-    "url": "https://skribbl.io/",
-    "image": "/img/games/skribble.webp",
-    "usesProxy": true
+    "name": "Skribbl.io",
+    "url": "/misc/play/?title=Skribbl.io&link=skribbl-io",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a6189fcbc3f79635cd33b76383ed51f634c800f8/misc/skribbl-io/img.webp",
+    "usesProxy": false
   },
   {
     "name": "Brotato",
@@ -1533,9 +1552,9 @@
   },
   {
     "name": "Slither.io",
-    "url": "https://slither.io/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/slither-io/img.webp",
-    "usesProxy": true
+    "author": "Steve Howse",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a1477f62e98f12f880523cfe4eecee7cee256601/misc/slither-io/img.webp",
+    "usesProxy": false
   },
   {
     "name": "Level Devil",
@@ -1572,10 +1591,10 @@
   },
   {
     "name": "Smash Karts",
-    "url": "https://htmlxm.github.io/h/smash-karts/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/smashkarts/img.webp",
+    "url": "/misc/play/?title=Smash%20Karts&author=Tall%20Team&link=smashkarts",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@0af9b9e9b95b780314478a575b91d5ee5a33c434/misc/smashkarts/img.webp",
     "preview": "/img/videos/preview/smashkarts.mp4",
-    "usesProxy": true
+    "usesProxy": false
   },
   {
     "name": "Snow Rider 3D",
@@ -1650,7 +1669,7 @@
   {
     "name": "Fruit Merge",
     "url": "/misc/play/?title=Fruit%20Merge&author=Aladdin%20X&link=fruit-merge",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@86dba3822eb145dd1780438a918249e111dc9cae/misc/fruit-merge/icons/icon-256.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/fruit-merge/icons/icon-256.webp",
     "usesProxy": false
   },
   {
@@ -1669,7 +1688,7 @@
   },
   {
     "name": "Solar Smash",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/solar-smash/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@75a6a6a802459468adf6340e09f96f89f16f0622/misc/solar-smash/img.webp",
     "author": "Paradyme",
     "usesProxy": false
   },
@@ -1682,9 +1701,9 @@
   },
   {
     "name": "Territorial.io",
-    "url": "https://territorial.io/",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/Territorial.io/img.webp",
-    "usesProxy": true
+    "author": "David Tschacher",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a6189fcbc3f79635cd33b76383ed51f634c800f8/misc/territorial-io/img.webp",
+    "usesProxy": false
   },
   {
     "name": "Tetris",
@@ -1735,6 +1754,7 @@
     "name": "Tunnel Rush",
     "url": "/misc/play/?title=Tunnel%20Rush&author=Deer%20cat%20games&link=tunnel-rush",
     "image": "https://cdn.jsdelivr.net/gh/55gms/assets@86dba3822eb145dd1780438a918249e111dc9cae/misc/tunnel-rush/img/tunnel.webp",
+    "preview": "/img/videos/preview/tunnelrush.mp4",
     "usesProxy": false
   },
   {
@@ -1816,24 +1836,19 @@
     "name": "WBWWB",
     "url": "/misc/play/?title=WBWWB&author=Mismatch%20Studio&link=webecomewhatwebehold",
     "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/webecomewhatwebehold/img.webp",
+    "preview": "/img/videos/preview/webecomewhatwebehold.mp4",
     "usesProxy": false
   },
   {
     "name": "Whack Your Boss",
     "url": "/misc/play/?title=Whack%20Your%20Boss&author=Doodieman&link=flash/index.html%3Fswf%3Dwhack-your-boss-24.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/1.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/1.webp",
     "usesProxy": false
   },
   {
     "name": "Whack Your Computer",
     "url": "/misc/play/?title=Whack%20Your%20Computer&author=Doodieman&link=flash/index.html%3Fswf%3Dwhack_your_computer_12_ways.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/wyc.webp",
-    "usesProxy": false
-  },
-  {
-    "name": "Whack Your Ex",
-    "url": "/misc/play/?title=Whack%20Your%20Ex&author=Doodieman&link=flash/index.html%3Fswf%3Dwhack-your-ex.swf",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flash/img/wyx.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/flash/img/wyc.webp",
     "usesProxy": false
   },
   {
@@ -1863,9 +1878,9 @@
   },
   {
     "name": "digdig.io",
-    "url": "https://digdig.io/",
-    "image": "/img/games/digdigio.webp",
-    "usesProxy": true
+    "author": "M28",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a8ab243ac6f5e696c094bfd8499b6f21e7fb7487/misc/digdig-io/img.webp",
+    "usesProxy": false
   },
   {
     "name": "Buckshot Roulette",
@@ -1948,9 +1963,9 @@
   },
   {
     "name": "Zorr.pro",
-    "url": "zorr.pro",
-    "image": "/img/games/Beetle_(Common).webp",
-    "usesProxy": true
+    "author": "Sigma Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a6189fcbc3f79635cd33b76383ed51f634c800f8/misc/zorr-pro/img.webp",
+    "usesProxy": false
   },
   {
     "name": "GBA Games",
@@ -1999,256 +2014,256 @@
   {
     "name": "Stick War: Legacy",
     "author": "Max Games Studios",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stick-war-legacy/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@75a6a6a802459468adf6340e09f96f89f16f0622/misc/stick-war-legacy/img.webp",
     "usesProxy": false
   },
   {
     "name": "War The Knights",
     "author": "BANZAI",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/war-the-knights/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/war-the-knights/img.webp",
     "usesProxy": false
   },
   {
     "name": "Bouncemasters",
     "author": "Azur Games, Playgendary",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/bouncemasters/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@75a6a6a802459468adf6340e09f96f89f16f0622/misc/bouncemasters/img.webp",
     "preview": "/img/videos/preview/bouncemasters.mp4",
     "usesProxy": false
   },
   {
     "name": "Spaceflight Simulator",
     "author": "Team Curiosity",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/spaceflight-simulator/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@4bcefd9ea69f3b41c0225747f3ef5394ef5439b4/misc/spaceflight-simulator/img.webp",
     "usesProxy": false
   },
   {
     "name": "Slime Dunk",
     "author": "Venturous",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/slime-dunk/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/slime-dunk/img.webp",
     "preview": "/img/videos/preview/slimedunk.mp4",
     "usesProxy": false
   },
   {
     "name": "Dino Fighter",
     "author": "Lumamind",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/dino-fighter/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/dino-fighter/img.webp",
     "preview": "/img/videos/preview/dinofighter.mp4",
     "usesProxy": false
   },
   {
     "name": "Who Is?",
     "author": "Unico Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/who-is/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/who-is/img.webp",
     "preview": "/img/videos/preview/whois.mp4",
     "usesProxy": false
   },
   {
     "name": "Aquapark.io",
     "author": "Voodoo",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/aquapark-io/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/aquapark-io/img.webp",
     "preview": "/img/videos/preview/aquaparkio.mp4",
     "usesProxy": false
   },
   {
     "name": "Rescue the Fish",
     "author": "Blabbers Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/rescue-the-fish/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/rescue-the-fish/img.webp",
     "preview": "/img/videos/preview/rescuethefish.mp4",
     "usesProxy": false
   },
   {
     "name": "Fish Eat Fish",
     "author": "Indiesoft",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/fish-eat-fish/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/fish-eat-fish/img.webp",
     "preview": "/img/videos/preview/fisheatfish.mp4",
     "usesProxy": false
   },
   {
     "name": "Knife Merge",
     "author": "WeDoYouPlay",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/knife-merge/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/knife-merge/img.webp",
     "preview": "/img/videos/preview/knifemerge.mp4",
     "usesProxy": false
   },
   {
     "name": "Dino Simulator",
     "author": "Story Giant Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/dino-simulator/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/dino-simulator/img.webp",
     "preview": "/img/videos/preview/dinosimulator.mp4",
     "usesProxy": false
   },
   {
     "name": "Fashion Legends",
     "author": "Jungle Tavern",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/fashion-legends/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/fashion-legends/img.webp",
     "preview": "/img/videos/preview/fashionlegends.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Castle",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@f1027ba0445b825609a579e132b3ce6744e86a48/misc/blumgi-castle/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-castle/img.webp",
     "preview": "/img/videos/preview/blumgicastle.mp4",
     "usesProxy": false
   },
   {
     "name": "You Monster",
     "author": "Pavlo Sich",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/you-monster/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/you-monster/img.webp",
     "preview": "/img/videos/preview/youmonster.mp4",
     "usesProxy": false
   },
   {
     "name": "Parkour Race",
     "author": "Madbox",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/parkour-race/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/parkour-race/img.webp",
     "preview": "/img/videos/preview/parkourrace.mp4",
     "usesProxy": false
   },
   {
     "name": "Car Machines",
     "author": "emolingo games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/car-machines/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/car-machines/img.webp",
     "preview": "/img/videos/preview/carmachines.mp4",
     "usesProxy": false
   },
   {
     "name": "Moto Trap",
     "author": "LongStar",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/moto-trap/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/moto-trap/img.webp",
     "preview": "/img/videos/preview/mototrap.mp4",
     "usesProxy": false
   },
   {
     "name": "Bacon Survivor",
     "author": "SnoutUp Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/bacon-survivor/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/bacon-survivor/img.webp",
     "preview": "/img/videos/preview/baconsurvivor.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Dragon",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/blumgi-dragon/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-dragon/img.webp",
     "preview": "/img/videos/preview/blumgidragon.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Soccer",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/blumgi-soccer/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-soccer/img.webp",
     "preview": "/img/videos/preview/blumgisoccer.mp4",
     "usesProxy": false
   },
   {
     "name": "BoxRob",
     "author": "7Spot Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/boxrob/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/boxrob/img.webp",
     "preview": "/img/videos/preview/boxrob.mp4",
     "usesProxy": false
   },
   {
     "name": "Stickman Merge",
     "author": "Shima",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickman-merge/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stickman-merge/img.webp",
     "preview": "/img/videos/preview/stickmanmerge.mp4",
     "usesProxy": false
   },
   {
     "name": "Perfect Landing, Plane Pilot",
     "author": "GeniGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/perfect-landing-plane-pilot/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/perfect-landing-plane-pilot/img.webp",
     "preview": "/img/videos/preview/perfectlandingplanepilot.mp4",
     "usesProxy": false
   },
   {
     "name": "Unicycle Legend",
     "author": "Unept",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/unicycle-legend/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/unicycle-legend/img.webp",
     "preview": "/img/videos/preview/unicyclelegend.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Ball",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/blumgi-ball/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-ball/img.webp",
     "preview": "/img/videos/preview/blumgiball.mp4",
     "usesProxy": false
   },
   {
     "name": "No Pain No Gain",
     "author": "Rike Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/no-pain-no-gain/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/no-pain-no-gain/img.webp",
     "preview": "/img/videos/preview/nopainnogain.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Bloom",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/blumgi-bloom/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-bloom/img.webp",
     "preview": "/img/videos/preview/blumgibloom.mp4",
     "usesProxy": false
   },
   {
     "name": "Merge Round Racers",
     "author": "TinyDobbins",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/merge-round-racers/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/merge-round-racers/img.webp",
     "preview": "/img/videos/preview/mergeroundracers.mp4",
     "usesProxy": false
   },
   {
     "name": "Adventure Miner",
     "author": "Izyplay Game Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/adventure-miner/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/adventure-miner/img.webp",
     "preview": "/img/videos/preview/adventureminer.mp4",
     "usesProxy": false
   },
   {
     "name": "Idle Success",
     "author": "No PowerUp",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/idle-success/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/idle-success/img.webp",
     "preview": "/img/videos/preview/idlesuccess.mp4",
     "usesProxy": false
   },
   {
     "name": "Airplane Manager",
     "author": "StoreRider",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/airplane-manager/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/airplane-manager/img.webp",
     "preview": "/img/videos/preview/airplanemanager.mp4",
     "usesProxy": false
   },
   {
     "name": "Johnny Trigger",
     "author": "SayGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/johnny-trigger/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/johnny-trigger/img.webp",
     "preview": "/img/videos/preview/johnnytrigger.mp4",
     "usesProxy": false
   },
   {
     "name": "Johnny Trigger Sniper",
     "author": "SayGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/johnny-trigger-sniper/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/johnny-trigger-sniper/img.webp",
     "preview": "/img/videos/preview/johnnytriggersniper.mp4",
     "usesProxy": false
   },
   {
     "name": "Roller",
     "author": "Fancade",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/roller/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/roller/img.webp",
     "preview": "/img/videos/preview/roller.mp4",
     "usesProxy": false
   },
   {
     "name": "Magic Battleground",
     "author": "vessel",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/magic-battleground/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/magic-battleground/img.webp",
     "preview": "/img/videos/preview/magicbattleground.mp4",
     "usesProxy": false
   },
   {
     "name": "Backrooms Recovery",
     "author": "Sleepless Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/backrooms-recovery/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/backrooms-recovery/img.webp",
     "preview": "/img/videos/preview/backroomsrecovery.mp4",
     "usesProxy": false
   },
@@ -2261,245 +2276,245 @@
   {
     "name": "Perfect Shape",
     "author": "Sunday Monday",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/perfect-shape/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/perfect-shape/img.webp",
     "preview": "/img/videos/preview/perfectshape.mp4",
     "usesProxy": false
   },
   {
     "name": "Punchy Guy",
     "author": "Finz Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/punchy-guy/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/punchy-guy/img.webp",
     "preview": "/img/videos/preview/punchyguy.mp4",
     "usesProxy": false
   },
   {
     "name": "World of Screw",
     "author": "Seal Unicorn Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/world-of-screw/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/world-of-screw/img.webp",
     "preview": "/img/videos/preview/worldofscrew.mp4",
     "usesProxy": false
   },
   {
     "name": "Bullet Bros",
     "author": "gametornado",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/bullet-bros/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/bullet-bros/img.webp",
     "preview": "/img/videos/preview/bulletbros.mp4",
     "usesProxy": false
   },
   {
     "name": "Stick Rush",
     "author": "EasyCats",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stick-rush/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stick-rush/img.webp",
     "preview": "/img/videos/preview/stickrush.mp4",
     "usesProxy": false
   },
   {
     "name": "Supercar Legends",
     "author": "Jungle Tavern",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/supercar-legends/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/supercar-legends/img.webp",
     "preview": "/img/videos/preview/supercarlegends.mp4",
     "usesProxy": false
   },
   {
     "name": "Goods Master",
     "author": "Tuki Tuki Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/goods-master/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/goods-master/img.webp",
     "preview": "/img/videos/preview/goodsmaster.mp4",
     "usesProxy": false
   },
   {
     "name": "Master Chess",
     "author": "Code This Lab",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/master-chess/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/master-chess/img.webp",
     "preview": "/img/videos/preview/masterchess.mp4",
     "usesProxy": false
   },
   {
     "name": "Hexellent",
     "author": "Seal Unicorn Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/hexellent/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/hexellent/img.webp",
     "preview": "/img/videos/preview/hexellent.mp4",
     "usesProxy": false
   },
   {
     "name": "Marble Run 3D",
     "author": "OSA Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/marble-run-3d/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/marble-run-3d/img.webp",
     "preview": "/img/videos/preview/marblerun3d.mp4",
     "usesProxy": false
   },
   {
     "name": "Ragdoll Chaos",
     "author": "OSA Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/ragdoll-chaos/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/ragdoll-chaos/img.webp",
     "preview": "/img/videos/preview/ragdollchaos.mp4",
     "usesProxy": false
   },
   {
     "name": "Gas Station",
     "author": "Pinpin Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/gas-station/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/gas-station/img.webp",
     "preview": "/img/videos/preview/gasstation.mp4",
     "usesProxy": false
   },
   {
     "name": "Rodeo Stampede",
     "author": "Featherweight Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/rodeo-stampede/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/rodeo-stampede/img.webp",
     "preview": "/img/videos/preview/rodeostampede.mp4",
     "usesProxy": false
   },
   {
     "name": "Carnado Stunt Car",
     "author": "Kage Vision",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/carnado-stunt-car/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/carnado-stunt-car/img.webp",
     "preview": "/img/videos/preview/carnadostuntcar.mp4",
     "usesProxy": false
   },
   {
     "name": "Car Circle",
     "author": "Shoom Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/car-circle/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/car-circle/img.webp",
     "preview": "/img/videos/preview/carcircle.mp4",
     "usesProxy": false
   },
   {
     "name": "Capitalist Bus Driver",
     "author": "Xscape",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/capitalist-bus-driver/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/capitalist-bus-driver/img.webp",
     "preview": "/img/videos/preview/capitalistbusdriver.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Merge",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/blumgi-merge/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-merge/img.webp",
     "preview": "/img/videos/preview/blumgimerge.mp4",
     "usesProxy": false
   },
   {
     "name": "Basketball Superstars",
     "author": "Virtual Projects",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/basketball-superstars/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/basketball-superstars/img.webp",
     "preview": "/img/videos/preview/basketballsuperstars.mp4",
     "usesProxy": false
   },
   {
     "name": "Basketball REAL",
     "author": "splax.net",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/basketball-real/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/basketball-real/img.webp",
     "preview": "/img/videos/preview/basketballreal.mp4",
     "usesProxy": false
   },
   {
     "name": "A Small World Cup 2",
     "author": "Rujo Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/a-small-world-cup-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/a-small-world-cup-2/img.webp",
     "preview": "/img/videos/preview/asmallworldcup2.mp4",
     "usesProxy": false
   },
   {
     "name": "American Football REAL",
     "author": "splax.net",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/american-football-real/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/american-football-real/img.webp",
     "preview": "/img/videos/preview/americanfootballreal.mp4",
     "usesProxy": false
   },
   {
     "name": "Hole.io",
     "author": "Voodoo",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/hole-io/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/hole-io/img.webp",
     "preview": "/img/videos/preview/holeio.mp4",
     "usesProxy": false
   },
   {
     "name": "Dino Bros",
     "author": "Fancade",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/dino-bros/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/dino-bros/img.webp",
     "preview": "/img/videos/preview/dinobros.mp4",
     "usesProxy": false
   },
   {
     "name": "Stick Defenders",
     "author": "TinyDobbins",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stick-defenders/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stick-defenders/img.webp",
     "preview": "/img/videos/preview/stickdefenders.mp4",
     "usesProxy": false
   },
   {
     "name": "Mophead Dash",
     "author": "gametornado",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/mophead-dash/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/mophead-dash/img.webp",
     "preview": "/img/videos/preview/mopheaddash.mp4",
     "usesProxy": false
   },
   {
     "name": "Harvest Loop",
     "author": "Kreativitas Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/harvest-loop/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/harvest-loop/img.webp",
     "preview": "/img/videos/preview/harvestloop.mp4",
     "usesProxy": false
   },
   {
     "name": "Fruits of Fury",
     "author": "berru and para",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/fruits-of-fury/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/fruits-of-fury/img.webp",
     "preview": "/img/videos/preview/fruitsoffury.mp4",
     "usesProxy": false
   },
   {
     "name": "Snow Train Odyssey",
     "author": "Lucas Sanders",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/snow-train-odyssey/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/snow-train-odyssey/img.webp",
     "preview": "/img/videos/preview/snowtrainodyssey.mp4",
     "usesProxy": false
   },
   {
     "name": "Slice Master",
     "author": "Voodoo",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/slice-master/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/slice-master/img.webp",
     "preview": "/img/videos/preview/slicemaster.mp4",
     "usesProxy": false
   },
   {
     "name": "Stickman Battle",
     "author": "EasyCats",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickman-battle/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stickman-battle/img.webp",
     "preview": "/img/videos/preview/stickmanbattle.mp4",
     "usesProxy": false
   },
   {
     "name": "Flip Bros",
     "author": "Gametornado",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/flip-bros/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/flip-bros/img.webp",
     "preview": "/img/videos/preview/flipbros.mp4",
     "usesProxy": false
   },
   {
     "name": "Eagle Ride",
     "author": "Aron Sommer",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/eagle-ride/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/eagle-ride/img.webp",
     "preview": "/img/videos/preview/eagleride.mp4",
     "usesProxy": false
   },
   {
     "name": "Color Pencil Run",
     "author": "OSA Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/color-pencil-run/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/color-pencil-run/img.webp",
     "preview": "/img/videos/preview/colorpencilrun.mp4",
     "usesProxy": false
   },
   {
     "name": "Duck Merge",
     "author": "Sakkat Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/duck-merge/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/duck-merge/img.webp",
     "preview": "/img/videos/preview/duckmerge.mp4",
     "usesProxy": false
   },
   {
     "name": "Perfect Peel",
     "author": "Fomo Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/perfect-peel/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/perfect-peel/img.webp",
     "preview": "/img/videos/preview/perfectpeel.mp4",
     "usesProxy": false
   },
@@ -2513,84 +2528,84 @@
   {
     "name": "Retro Highway",
     "author": "Icebird Studios",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/retro-highway/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/retro-highway/img.webp",
     "preview": "/img/videos/preview/retrohighway.mp4",
     "usesProxy": false
   },
   {
     "name": "Stick Fighter",
     "author": "ARF Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stick-fighter/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stick-fighter/img.webp",
     "preview": "/img/videos/preview/stickfighter.mp4",
     "usesProxy": false
   },
   {
     "name": "Kick The Buddy",
     "author": "Playgendary",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/kick-the-buddy/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/kick-the-buddy/img.webp",
     "preview": "/img/videos/preview/kickthebuddy.mp4",
     "usesProxy": false
   },
   {
     "name": "Slime Journey",
     "author": "Nineties Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/slime-journey/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/slime-journey/img.webp",
     "preview": "/img/videos/preview/slimejourney.mp4",
     "usesProxy": false
   },
   {
     "name": "Soccer REAL",
     "author": "splax.net",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/soccer-real/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/soccer-real/img.webp",
     "preview": "/img/videos/preview/soccerreal.mp4",
     "usesProxy": false
   },
   {
     "name": "Apple Worm",
     "author": "Gibton",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/apple-worm/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/apple-worm/img.webp",
     "preview": "/img/videos/preview/appleworm.mp4",
     "usesProxy": false
   },
   {
     "name": "Buck Bounce",
     "author": "Slurpcanon",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/buck-bounce/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/buck-bounce/img.webp",
     "preview": "/img/videos/preview/buckbounce.mp4",
     "usesProxy": false
   },
   {
     "name": "Longcat",
     "author": "Fancade",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/longcat/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/longcat/img.webp",
     "preview": "/img/videos/preview/longcat.mp4",
     "usesProxy": false
   },
   {
     "name": "Monster Match",
     "author": "Fancade",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/monster-match/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/monster-match/img.webp",
     "preview": "/img/videos/preview/monstermatch.mp4",
     "usesProxy": false
   },
   {
     "name": "My Perfect Hotel",
     "author": "SayGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/my-perfect-hotel/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/my-perfect-hotel/img.webp",
     "preview": "/img/videos/preview/myperfecthotel.mp4",
     "usesProxy": false
   },
   {
     "name": "Plonky",
     "author": "GameTornado",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/plonky/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/plonky/img.webp",
     "preview": "/img/videos/preview/plonky.mp4",
     "usesProxy": false
   },
   {
     "name": "Sandtris",
     "author": "A-Team",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/sandtris/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/sandtris/img.webp",
     "preview": "/img/videos/preview/sandtris.mp4",
     "usesProxy": false
   },
@@ -2610,28 +2625,28 @@
   {
     "name": "Blumgi Splash",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/blumgi-splash/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-splash/img.webp",
     "preview": "/img/videos/preview/blumgisplash.mp4",
     "usesProxy": false
   },
   {
     "name": "Space Waves",
     "author": "DoGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/space-waves/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/space-waves/img.webp",
     "preview": "/img/videos/preview/spacewaves.mp4",
     "usesProxy": false
   },
   {
     "name": "Mad Skills Motocross 2",
     "author": "Turborilla",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@986005e191dc455b97b71ed6fcf180748c7f7dc1/misc/mad-skills-motocross-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/mad-skills-motocross-2/img.webp",
     "preview": "/img/videos/preview/madskillsmotocross2.mp4",
     "usesProxy": false
   },
   {
     "name": "Stunt Bike Extreme",
     "author": "Hyperkani",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stunt-bike-extreme/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stunt-bike-extreme/img.webp",
     "preview": "/img/videos/preview/stuntbikeextreme.mp4",
     "usesProxy": false
   },
@@ -2644,14 +2659,14 @@
   {
     "name": "Ragdoll Fall",
     "author": "QKY Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/ragdoll-fall/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/ragdoll-fall/img.webp",
     "preview": "/img/videos/preview/ragdollfall.mp4",
     "usesProxy": false
   },
   {
     "name": "Tiny Towers",
     "author": "NimbleBit",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/tiny-towers/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/tiny-towers/img.webp",
     "preview": "/img/videos/preview/tinytowers.mp4",
     "usesProxy": false
   },
@@ -2665,63 +2680,63 @@
   {
     "name": "Stickman Climb 3D",
     "author": "No Pressure",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickman-climb-3d/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/stickman-climb-3d/img.webp",
     "preview": "/img/videos/preview/stickmanclimb3d.mp4",
     "usesProxy": false
   },
   {
     "name": "Deadly Descent",
     "author": "Andrey Melnikov",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/deadly-descent/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/deadly-descent/img.webp",
     "preview": "/img/videos/preview/deadlydecent.mp4",
     "usesProxy": false
   },
   {
     "name": "Blumgi Bounce",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/blumgi-bounce/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-bounce/img.webp",
     "preview": "/img/videos/preview/blumgibounce.mp4",
     "usesProxy": false
   },
   {
     "name": "Hill Climb Racing",
     "author": "Fingersoft",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/hill-climb-racing/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/hill-climb-racing/img.webp",
     "preview": "/img/videos/preview/hillclimbracing.mp4",
     "usesProxy": false
   },
   {
     "name": "Snake Pivot",
     "author": "Fancade",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/snake-pivot/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/snake-pivot/img.webp",
     "preview": "/img/videos/preview/snakepivot.mp4",
     "usesProxy": false
   },
   {
     "name": "Stunt Car Extreme",
     "author": "Hyperkani",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stunt-car-extreme/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stunt-car-extreme/img.webp",
     "preview": "/img/videos/preview/stuntcarextreme.mp4",
     "usesProxy": false
   },
   {
     "name": "Sausage Flip",
     "author": "Madbox",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/sausage-flip/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/sausage-flip/img.webp",
     "preview": "/img/videos/preview/sausageflip.mp4",
     "usesProxy": false
   },
   {
     "name": "Mine Line",
     "author": "Shoom Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/mine-line/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/mine-line/img.webp",
     "preview": "/img/videos/preview/mineline.mp4",
     "usesProxy": false
   },
   {
     "name": "Stickman Run",
     "author": "Shima",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/stickman-run/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stickman-run/img.webp",
     "preview": "/img/videos/preview/stickmanrun.mp4",
     "usesProxy": false
   },
@@ -2740,14 +2755,14 @@
   {
     "name": "Jumping Shell",
     "author": "Robert Alvarez",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/jumping-shell/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/jumping-shell/img.webp",
     "preview": "/img/videos/preview/jumpingshell.mp4",
     "usesProxy": false
   },
   {
     "name": "Brain Test",
     "author": "Unico",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/brain-test/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/brain-test/img.webp",
     "preview": "/img/videos/preview/braintest.mp4",
     "usesProxy": false
   },
@@ -2779,21 +2794,21 @@
   {
     "name": "Idle Ants",
     "author": "Madbox",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/idle-ants/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/idle-ants/img.webp",
     "preview": "/img/videos/preview/idleants.mp4",
     "usesProxy": false
   },
   {
     "name": "Idle Digging Tycoon",
     "author": "No PowerUp",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/idle-digging-tycoon/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/idle-digging-tycoon/img.webp",
     "preview": "/img/videos/preview/idlediggingtycoon.mp4",
     "usesProxy": false
   },
   {
     "name": "Idle Lumber Inc",
     "author": "No PowerUp",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/idle-lumber-inc/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/idle-lumber-inc/img.webp",
     "preview": "/img/videos/preview/idlelumberinc.mp4",
     "usesProxy": false
   },
@@ -2819,28 +2834,28 @@
   {
     "name": "Smash It",
     "author": "OSA Studio",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/smash-it/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/smash-it/img.webp",
     "preview": "/img/videos/preview/smashit.mp4",
     "usesProxy": false
   },
   {
     "name": "Poor Eddie",
     "author": "GameTornado",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/poor-eddie/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/poor-eddie/img.webp",
     "preview": "/img/videos/preview/pooreddie.mp4",
     "usesProxy": false
   },
   {
     "name": "Steal A Brainrot",
     "author": "SpyderSammy",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/steal-a-brainrot/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/steal-a-brainrot/img.webp",
     "preview": "/img/videos/preview/stealabrainrot.mp4",
     "usesProxy": false
   },
   {
     "name": "Stickman Bike",
     "author": "WeLoPlay",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickman-bike/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stickman-bike/img.webp",
     "preview": "/img/videos/preview/stickmanbike.mp4",
     "usesProxy": false
   },
@@ -2853,7 +2868,7 @@
   {
     "name": "Crazy Bikes",
     "author": "No Pressure",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/crazy-bikes/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/crazy-bikes/img.webp",
     "preview": "/img/videos/preview/crazybikes.mp4",
     "usesProxy": false
   },
@@ -2867,21 +2882,21 @@
   {
     "name": "Day Of Meat: Radiation",
     "author": "Lampogolovii",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/day-of-meat-radiation/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/day-of-meat-radiation/img.webp",
     "preview": "/img/videos/preview/dayofmeatradiation.mp4",
     "usesProxy": false
   },
   {
     "name": "Stick Merge",
     "author": "TinyDobbins",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickmerge/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/stickmerge/img.webp",
     "preview": "/img/videos/preview/stickmerge.mp4",
     "usesProxy": false
   },
   {
     "name": "Penalty Shooters 2",
     "author": "Physical Form",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/penalty-shooters-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@2331368a1bccdb680b402abe3718f272b5aa6bc4/misc/penalty-shooters-2/img.webp",
     "preview": "/img/videos/preview/penaltyshooters2.mp4",
     "usesProxy": false
   },
@@ -2901,7 +2916,7 @@
   {
     "name": "Blumgi Paintball",
     "author": "Blumgi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e899179b25ba3966a87383c0e4092168d9513472/misc/blumgi-paintball/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/blumgi-paintball/img.webp",
     "preview": "/img/videos/preview/blumgipaintball.mp4",
     "usesProxy": false
   },
@@ -2920,14 +2935,14 @@
   {
     "name": "Digging Master",
     "author": "No PowerUp",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/digging-master/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/digging-master/img.webp",
     "preview": "/img/videos/preview/diggingmaster.mp4",
     "usesProxy": false
   },
   {
     "name": "Happy Glass",
     "author": "Lion Studios",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8c89e0016e7d61f82bc2674662454c8c72d9cf6b/misc/happy-glass/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/happy-glass/img.webp",
     "preview": "/img/videos/preview/happyglass.mp4",
     "usesProxy": false
   },
@@ -2946,14 +2961,14 @@
   {
     "name": "CircloO",
     "author": "Florian",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/circloo/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/circloo/img.webp",
     "preview": "/img/videos/preview/circloo.mp4",
     "usesProxy": false
   },
   {
     "name": "Ducklings.io",
     "author": "Pelican Party",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/ducklings-io/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/ducklings-io/img.webp",
     "preview": "/img/videos/preview/ducklingsio.mp4",
     "usesProxy": false
   },
@@ -2998,21 +3013,21 @@
   {
     "name": "Fear Response",
     "author": "No Pressure",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/fear-response/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/fear-response/img.webp",
     "preview": "/img/videos/preview/fearresponse.mp4",
     "usesProxy": false
   },
   {
     "name": "Red Ball 4",
     "author": "FDG",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/redball-4/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/redball-4/img.webp",
     "preview": "/img/videos/preview/redball4.mp4",
     "usesProxy": false
   },
   {
     "name": "Temple Run 2",
     "author": "Imangi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/temple-run-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/temple-run-2/img.webp",
     "preview": "/img/videos/preview/templerun2.mp4",
     "usesProxy": false
   },
@@ -3031,7 +3046,7 @@
   {
     "name": "Neon Swing",
     "author": "Famobi",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/neon-swing/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/neon-swing/img.webp",
     "usesProxy": false
   },
   {
@@ -3113,7 +3128,7 @@
   {
     "name": "Adventure Drivers",
     "author": "Faramel",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/adventure-drivers/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/adventure-drivers/img.webp",
     "preview": "/img/videos/preview/adventuredrivers.mp4",
     "usesProxy": false
   },
@@ -3127,7 +3142,7 @@
   {
     "name": "Mr Racer",
     "author": "ChennaiGames",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/mrracer/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/mrracer/img.webp",
     "preview": "/img/videos/preview/mrracer.mp4",
     "usesProxy": false
   },
@@ -3152,20 +3167,20 @@
   {
     "name": "Stickman Climb 2",
     "author": "No Pressure Studios",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/stickman-climb-2/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/stickman-climb-2/img.webp",
     "preview": "/img/videos/preview/stickmanclimb2.mp4",
     "usesProxy": false
   },
   {
     "name": "Ragdoll Fight",
     "author": "Pizza Edition",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/ragdoll-fight/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/ragdoll-fight/img.webp",
     "usesProxy": false
   },
   {
     "name": "Reel Tycoon",
     "author": "Pizza Edition",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/reel-tycoon/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/reel-tycoon/img.webp",
     "usesProxy": false
   },
   {
@@ -3183,84 +3198,267 @@
   {
     "name": "Granny",
     "author": "DVloper",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/granny/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/granny/img.webp",
     "usesProxy": false
   },
   {
     "name": "School Cleaning",
     "author": "Puzzle Go",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/school-cleaning/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/school-cleaning/img.webp",
     "preview": "/img/videos/preview/schoolcleaning.mp4",
     "usesProxy": false
   },
   {
     "name": "Robo Cleaner Simulator",
     "author": "Camu",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/robo-cleaner-simulator/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/robo-cleaner-simulator/img.webp",
     "preview": "/img/videos/preview/robocleanersimulator.mp4",
     "usesProxy": false
   },
   {
     "name": "Under the Red Sky",
     "author": "Federico Calchera & Dedra",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/under-the-red-sky/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/under-the-red-sky/img.webp",
     "preview": "/img/videos/preview/undertheredsky.mp4",
     "usesProxy": false
   },
   {
     "name": "Digger Escape",
     "author": "Platonov Developer",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/digger-escape/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/digger-escape/img.webp",
     "preview": "/img/videos/preview/diggerescape.mp4",
     "usesProxy": false
   },
   {
     "name": "Idle Cowshed",
     "author": "Beedo Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/idle-cowshed/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/idle-cowshed/img.webp",
     "preview": "/img/videos/preview/idlecowshed.mp4",
     "usesProxy": false
   },
   {
     "name": "Pilot Life",
     "author": "Rabbit Mountain",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@284f8e96e592a97bac95a26e3676be7f8dd277f2/misc/pilot-life/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/pilot-life/img.webp",
+    "preview": "/img/videos/preview/pilotlife.mp4",
     "usesProxy": false
   },
   {
     "name": "NSR Street Car Racing",
     "author": "Yes2Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/nsr-street-car-racing/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/nsr-street-car-racing/img.webp",
+    "preview": "/img/videos/preview/nsrstreetcarracing.mp4",
     "usesProxy": false
   },
   {
     "name": "Flying Car Simulator",
     "author": "Blue Axis",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@2d038ea02d40ef5b69327c5df82282d2d6c88dde/misc/flying-car-simulator/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/flying-car-simulator/img.webp",
+    "preview": "/img/videos/preview/flyingcarsimulator.mp4",
     "usesProxy": false
   },
   {
     "name": "Beauty Salon",
     "author": "WeLoPlay",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@349c81bdc5d3cce0505f7952a6261996409809f2/misc/beauty-salon/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@28f2cc395f1ef1e4b81711e0e99ceab58ce29bb1/misc/beauty-salon/img.webp",
+    "preview": "/img/videos/preview/beautysalon.mp4",
     "usesProxy": false
   },
   {
     "name": "Count Control Legends",
     "author": "Jungle Tavern",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@349c81bdc5d3cce0505f7952a6261996409809f2/misc/count-control-legends/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/count-control-legends/img.webp",
+    "preview": "/img/videos/preview/countcontrollegends.mp4",
     "usesProxy": false
   },
   {
     "name": "Scary Teacher 3D",
     "author": "ZnK Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@349c81bdc5d3cce0505f7952a6261996409809f2/misc/scary-teacher-3d/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/scary-teacher-3d/img.webp",
+    "preview": "/img/videos/preview/scaryteacher3d.mp4",
     "usesProxy": false
   },
   {
     "name": "Brainrot Miner",
     "author": "Basurita Games",
-    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@349c81bdc5d3cce0505f7952a6261996409809f2/misc/brainrot-miner/img.webp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@82c086bd017fffe6f25feed81af64954a45db8b4/misc/brainrot-miner/img.webp",
+    "preview": "/img/videos/preview/brainrotminer.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Find The Needle in Haystack",
+    "author": "Sapling",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffe7743a73ff78a416b877b74e80845267ae417f/misc/find-the-needle-in-haystack/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Stickman Climb",
+    "author": "No Pressure Studios",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ffd1ca7360bc6e6d9dc0b7d4faf5f6c8e502c1b9/misc/stickman-climb/img.webp",
+    "preview": "/img/videos/preview/stickmanclimb.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "TNT Sandbox",
+    "author": "Kachki Productions",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@2dd0c88bc21229898473ccccb46f3facae27c222/misc/tnt-sandbox/img.webp",
+    "preview": "/img/videos/preview/tntsandbox.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Snow Plow",
+    "author": "Camu",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@fba53ab9d8ee99d985e5fb3668d45678bf8a4ede/misc/snow-plow/img.webp",
+    "preview": "/img/videos/preview/snowplow.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Country Balls World War",
+    "author": "koro.games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@bc2dda70f52868f8a0dccd6a73788290c0aca271/misc/country-balls-world-war/img.webp",
+    "preview": "/img/videos/preview/countryballsworldwar.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Nuts and Bolts: Screwing Puzzle",
+    "author": "Unico Studio",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@f2091c3b0e61526a82971451c2c3a9db382d82ec/misc/nuts-and-bolts-screwing-puzzle/img.webp",
+    "preview": "/img/videos/preview/nutsandboltsscrewingpuzzle.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Undead Slayer",
+    "author": "ANV Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@eb183d0b4debf8874e74b80385c5cb1beeed91ee/misc/undead-slayer/img.webp",
+    "preview": "/img/videos/preview/undeadslayer.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Krillion",
+    "author": "kp",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@90142cc74f604cbc28a256dc7bd78daabfb0e5f5/misc/krillion/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Hockey Bros",
+    "author": "Blue Wizard Digital",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8288456f45c9dee0daf48abbf8da91bbeb4db8e5/misc/hockey-bros/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "+1 Speed Keyboard Lucky Escape",
+    "author": "gameVgames",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a70dc25eeeb17de04ad7981defc95cf7989de0bc/misc/lucky-escape/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Fireboy and Watergirl 7: And Friends",
+    "author": "Septimaniac",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@bf394f4be631b404ec5b5002cc83915fa60c0e74/misc/fireboy-and-watergirl-7/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Tennis Masters",
+    "author": "MadPuffers",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@8b927508dc4343c6e56b99f7ed07b4724872b104/misc/tennis-masters/img.webp",
+    "preview": "/img/videos/preview/tennismasters.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Bike Bros",
+    "author": "Blue Wizard Digital",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@fee0d19fb0a9448c0b42a201d75bbfd93cc6fc9b/misc/bike-bros/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Fight Bros",
+    "author": "Blue Wizard Digital",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@04b261f296011df2e83283813dee5f9427b9b96c/misc/fight-bros/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Wrestle Bros",
+    "author": "Blue Wizard Digital",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@916ef900d7ada6161142bb2c62822f05cb9071e1/misc/wrestle-bros/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Kart Bros",
+    "author": "Blue Wizard Digital",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@0607d857845b7b2d5493ee94e615975b5ec1c04b/misc/kart-bros/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "MX OffRoad Master",
+    "author": "RHM Interactive",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ef898ca80a6b89faf73fe23270939ef9cd737338/misc/mx-offroad-master/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Fartnership",
+    "author": "Unknown",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@52946b8fa18cc45a4d3713a79e6976a7081528a5/misc/fartnership/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Don’t Drop ’Em",
+    "author": "Lispa Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@29f9ee7fd1269744dd6485759d95cd106c3d5996/misc/dont-drop-em/img.webp",
+    "preview": "/img/videos/preview/dontdropem.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Ninja Slash",
+    "author": "OSA Studio",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@16d53b94c3df4550e502476f536b98da04d323ac/misc/ninja-slash/img.webp",
+    "preview": "/img/videos/preview/ninjaslash.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Voxel Wreck",
+    "author": "SwiftRoll",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@7f715a3fe23b617d522c1345688527fb2d1c3241/misc/voxel-wreck/img.webp",
+    "preview": "/img/videos/preview/voxelwreck.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Speedway Racing",
+    "author": "Rabbit Mountain",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@e870f51bd21edb615a1e6bd054e762f7cc1212d9/misc/speedway-racing/img.webp",
+    "preview": "/img/videos/preview/speedwayracing.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Blocky Blast Puzzle",
+    "author": "OPlay Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@69068b067c9d1d6dd2941de63cb8f90a1bc3f08a/misc/blocky-blast-puzzle/img.webp",
+    "preview": "/img/videos/preview/blockyblastpuzzle.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Fish Eat Getting Big",
+    "author": "RHM Interactive",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@a744acd0e884ac2671387cecb79d76ab2388409e/misc/fish-eat-getting-big/img.webp",
+    "usesProxy": false
+  },
+  {
+    "name": "Slime Keyboard Escape",
+    "author": "Blasters",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@ec0e6eab7150f288035707e321d26c9498cfffd3/misc/slime-keyboard-escape/img.webp",
+    "preview": "/img/videos/preview/slimekeyboardescape.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "Rainbow Obby",
+    "author": "Emolingo Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@f351428df8c3097b99077412ae23383964c2e9d6/misc/rainbow-obby/img.webp",
+    "preview": "/img/videos/preview/rainbowobby.mp4",
+    "usesProxy": false
+  },
+  {
+    "name": "nitro.car",
+    "author": "Thinking Games",
+    "image": "https://cdn.jsdelivr.net/gh/55gms/assets@0cdd584b64bd74efcb5dc395dac7b016d2800d9f/misc/nitro-car-game/img.webp",
     "usesProxy": false
   }
 ]

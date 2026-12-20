@@ -8,6 +8,12 @@ var siteThemes = {
   forest: "Forest",
   sunset: "Sunset",
   contrast: "High Contrast",
+  amoled: "AMOLED",
+  crimson: "Crimson",
+  amethyst: "Amethyst",
+  ocean: "Ocean",
+  gold: "Gold",
+  rose: "Rose",
 };
 
 function getSafeTheme(theme) {
@@ -187,6 +193,39 @@ document.addEventListener("DOMContentLoaded", function () {
 
   document.getElementById("key").value = panicKey;
   document.getElementById("link").value = panicLink;
+  var panicToggle = document.getElementById("panicEnabled");
+  panicToggle.checked = localStorage.getItem("gms-panic-enabled") !== "false";
+  panicToggle.addEventListener("change", function () {
+    localStorage.setItem("gms-panic-enabled", String(panicToggle.checked));
+  });
+  var leaveGuardToggle = document.getElementById("leaveGuard");
+  leaveGuardToggle.checked = localStorage.getItem("gms-leave-guard") === "true";
+  leaveGuardToggle.addEventListener("change", function () {
+    localStorage.setItem("gms-leave-guard", String(leaveGuardToggle.checked));
+  });
+  var notifyToggle = document.getElementById("chatNotify");
+  var notifyTextToggle = document.getElementById("chatNotifyText");
+  notifyToggle.checked = localStorage.getItem("gms-chat-notify") !== "false";
+  notifyTextToggle.checked =
+    localStorage.getItem("gms-chat-notify-text") !== "false";
+  notifyTextToggle.disabled = !notifyToggle.checked;
+  notifyToggle.addEventListener("change", function () {
+    localStorage.setItem("gms-chat-notify", String(notifyToggle.checked));
+    notifyTextToggle.disabled = !notifyToggle.checked;
+    window.GMSChatNotify?.refresh();
+  });
+  var activityToggle = document.getElementById("chatActivity");
+  activityToggle.checked =
+    localStorage.getItem("gms-chat-activity") !== "false";
+  activityToggle.addEventListener("change", function () {
+    localStorage.setItem("gms-chat-activity", String(activityToggle.checked));
+  });
+  notifyTextToggle.addEventListener("change", function () {
+    localStorage.setItem(
+      "gms-chat-notify-text",
+      String(notifyTextToggle.checked),
+    );
+  });
   harryPotterElement = document.getElementById("harry-potter-presets");
   var themeSelect = document.getElementById("siteTheme");
   if (themeSelect) {
@@ -214,7 +253,78 @@ document.addEventListener("DOMContentLoaded", function () {
 
   setupAdSettings();
   setupImportDialog();
+  setupConnectionServer();
 });
+
+// Connection server: a server of the visitor's own, read by embed.html in
+// place of this site's /api/live/. Empty means the site's own server.
+var CONNECTION_SERVER_KEY = "gms-connection-server";
+
+// Returns the normalized URL, or throws with a message for the visitor.
+function normalizeConnectionServer(value) {
+  var url;
+  try {
+    url = new URL(value);
+  } catch {
+    throw new Error("Enter a full URL, like wss://example.com/");
+  }
+  if (url.protocol !== "wss:" && url.protocol !== "ws:") {
+    throw new Error("The URL must start with wss:// (or ws://).");
+  }
+  if (url.protocol === "ws:" && location.protocol === "https:") {
+    throw new Error("This page is on HTTPS, so the server must use wss://.");
+  }
+  if (url.username || url.password) {
+    throw new Error("Leave sign-in details out of the URL.");
+  }
+  url.hash = "";
+  return url.href;
+}
+
+function showConnectionServerStatus(text, isError) {
+  var status = document.getElementById("connectionServerStatus");
+  if (!status) return;
+  status.textContent = text;
+  status.classList.toggle("is-error", !!isError);
+}
+
+function setupConnectionServer() {
+  var input = document.getElementById("connectionServer");
+  if (!input) return;
+  var saved = localStorage.getItem(CONNECTION_SERVER_KEY) || "";
+  input.value = saved;
+  showConnectionServerStatus(
+    saved ? "Using your server." : "Using the 55GMS server.",
+  );
+  input.addEventListener("keydown", function (event) {
+    if (event.key === "Enter") saveConnectionServer();
+  });
+}
+
+function saveConnectionServer() {
+  var input = document.getElementById("connectionServer");
+  var value = input.value.trim();
+  if (!value) {
+    resetConnectionServer();
+    return;
+  }
+  try {
+    var url = normalizeConnectionServer(value);
+    localStorage.setItem(CONNECTION_SERVER_KEY, url);
+    input.value = url;
+    showConnectionServerStatus(
+      "Saved. The browser connects through it next time it opens.",
+    );
+  } catch (error) {
+    showConnectionServerStatus(error.message, true);
+  }
+}
+
+function resetConnectionServer() {
+  localStorage.removeItem(CONNECTION_SERVER_KEY);
+  document.getElementById("connectionServer").value = "";
+  showConnectionServerStatus("Using the 55GMS server.");
+}
 
 // Ads card: premium accounts pick their ads (read by adChoices() in
 // script.js); everyone else sees the switches locked on.

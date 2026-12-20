@@ -2,11 +2,16 @@
 
 <head>
   <script src="/assets/js/save-agent.js?v=4"></script>
-    <script src="/assets/js/loader-ui.js?v=5gz9swuael"></script>
-    <script src="/assets/js/game-loader.js?v=5gz9swuael" data-title="Brawl Simulator 3D"></script>
-    <!-- jsDelivr blocks this repo; GitHub serves it, but only as plain text,
-         so scripts are fetched and run from blobs and the styles are inline. -->
-    <base href="https://raw.githubusercontent.com/genizy/google-class/main/brawl-3d/">
+  <script
+    src="https://cdn.jsdelivr.net/gh/55gms/gms-ads@b995962daa60e71ea2ab3bdaf6e10f8c6853a7fe/embed/dist/sdk.min.js"
+    integrity="sha384-TshTwF2bDJgpoZFNenR6Wn1Ldh7BMyNG42LqxG2OTTuBEUk0+Nabn9pIPCWz5AIT"
+    crossorigin="anonymous"
+    data-game-id="brawl"
+    data-compat=""
+  ></script>
+    <script src="/assets/js/loader-ui.js?v=5ihzga0k8a"></script>
+    <script src="/assets/js/game-loader.js?v=5ihzga0k8a" data-title="Brawl Simulator 3D"></script>
+    <base href="https://cdn.jsdelivr.net/gh/55gms/assets@a814b93ade232a69efe625e3adc2b18e22087f81/misc/brawl/">
     <meta charset="utf-8" />
     <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
@@ -78,11 +83,10 @@
     </div>
     <!-- Additional body modules -->
     <script>
-        const chunkBaseUrl = "https://raw.githubusercontent.com/genizy/google-class/main/brawl-3d/";
         function getParts(file, start, end) {
             let parts = [];
             for (let i = start; i <= end; i++) {
-                parts.push(chunkBaseUrl + file + ".part" + i);
+                parts.push(file + ".part" + i);
             }
             return parts;
         }
@@ -480,6 +484,27 @@
 
 
             window.RewardedAdvShow = function (id) {
+                // 55GMS Ads: with no Yandex SDK here, the reward comes only
+                // with an ad GMSAds (sdk.min.js) grants.
+                if (ysdk == null) {
+                    if (!window.GMSAds) return YG2Instance('ErrorRewardedAdv');
+                    let opened = false;
+                    const onPause = () => {
+                        opened = true;
+                        YG2Instance('OpenRewardedAdv');
+                    };
+                    GMSAds.on('pause', onPause);
+                    GMSAds.showRewardedAd({ placement: 'rewarded', rewardId: String(id) }).then((r) => {
+                        GMSAds.off('pause', onPause);
+                        if (r.rewardGranted) {
+                            if (!opened) YG2Instance('OpenRewardedAdv');
+                            YG2Instance('RewardAdv', id);
+                            YG2Instance('CloseRewardedAdv');
+                        } else YG2Instance(opened ? 'CloseRewardedAdv' : 'ErrorRewardedAdv');
+                        FocusGame();
+                    });
+                    return;
+                }
                 try {
                     ysdk.adv.showRewardedVideo(
                         {

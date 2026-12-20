@@ -62,7 +62,10 @@ the game's window, before any game code runs, and records:
   ignored. A record over 4 MB (`RECORD_MAX_BYTES` in `cloud-saves.js`) is
   content the game downloaded, such as Mad Skills Motocross 2's 22 MB level
   archive: it stays out of the save, a restore leaves it in place, and where it
-  is missing the game downloads it again.
+  is missing the game downloads it again. A folder record's time (Emscripten's
+  `{ mode, timestamp }` with a directory mode) is saved as 0: every Unity or
+  Godot game rewrites all folders' times in the shared database when it
+  starts, which would make every other such game look changed.
 - IndexedDB records written from a Worker (Construct 3 in worker mode,
   Eaglercraft's world server). A worker started from a blob, as every game
   here starts its workers, first runs a hook that reports its writes to the
@@ -153,7 +156,7 @@ old ones until a play page launches it.
 | `startup-time` and the `/sandbox` database (Defold)                                           | dino-bros, drive-mad, gobble, longcat, monster-match, monster-track, recoil, roller, roper, snake-pivot, stacktris                                                                                         |
 | `localforage` (Construct 2 LocalStorage plugin) and `_C2SaveStates` (Construct 2 System save) | asmallworldcup, big-tower-tiny-square, eggy-car, idle-cowshed, knifehit, ovo, ovo3, paper-plane, stickman-boost                                                                                            |
 | `_C2SaveStates`; mrbullet's WebStorage keys are plain localStorage                            | bad-time-simulator, choppyorc, mrbullet, penalty-shooters-2, thereisnogame                                                                                                                                 |
-| One Ruffle page for every Flash game; its SharedObjects are localStorage keys the SWF names   | every `flash-*` game                                                                                                                                                                                       |
+| One Flint page for every Flash game; its SharedObjects are localStorage keys the SWF names    | every `flash-*` game                                                                                                                                                                                       |
 
 Shared names left as they are, as they hold no progress: storage checks that
 are removed at once (`test`, `testingLocalStorage`, `__missing`, `laya`,
@@ -233,6 +236,23 @@ by it.
 
 ## When syncing happens
 
+Every sync goes through `POST /api/saves-sync`, which settles any number of
+games in one request: the queue, Sync now, a launch and a background upload
+each make one call whatever the number of games. A call is split past 200
+games, 8 MB of uploads or 2 MB of expected downloads (from the sizes in the
+manifest), so a new browser taking an account's whole library gets it in
+pieces; a piece that fails leaves the other games alone. A download has no
+overall time limit, and fails only after 20 s without receiving anything. Sync
+now and Load from cloud use smaller pieces, four at once (5 games or 512 KB
+each, growing for a large library so there are about 40, to stay under the
+request limit). Each is settled as it is answered, so the bar on `/profile`
+counts games as they finish. Within a request the server runs uploads one at a time, as each takes its
+save's row lock and checks the quota, and reads everything else in one query.
+A second call is made only to offer data a browser had for a game before
+`save-agent.js` saw it, once the cloud's save shows what it covers, and Load
+from cloud makes a second call to keep this browser's differing copies in
+history before replacing them.
+
 - **Site pages** (`script.js`): a signed-in premium browser syncs what is
   waiting in its queue, in the background after load.
 - **Launch** (`GMSSaves.launch` on play pages): the frame's address is in
@@ -260,6 +280,12 @@ by it.
   10-minute token from `/api/saves-socket-token`. A device running that game
   marks it "Newer in the cloud" and takes it on the next launch; otherwise a
   game it has a copy of is refreshed in the background.
+- **Save button** (`assets/js/save-status.js`, in the play page's bar beside
+  reload and fullscreen): its icon and label show the game's status (Saved,
+  Save when this browser has changes the cloud lacks, Saving…, Newer in cloud,
+  Not saved, Offline, Sign in to save), from `GMSSaves.gameStatus`. A click
+  uploads now with `GMSSaves.saveNow`, for free accounts too; like every
+  upload while a game runs, it never writes the cloud's save into the game.
 - **Load from cloud** (`GMSSaves.restoreAll`, on `/profile`): restores every
   game that is only in the cloud or newer there. Games with changes in this
   browser that are not uploaded yet are skipped; Restore one by hand to
@@ -293,6 +319,7 @@ uuid from the request.
 | Route                                 | Does                                                              |
 | ------------------------------------- | ----------------------------------------------------------------- |
 | `GET /api/saves`                      | Manifest: each game's revision, hash, size, progress; limits      |
+| `POST /api/saves-sync`                | Many games at once (below); answers `{ results, manifest }`       |
 | `GET /api/saves/:game[?meta=1]`       | One save, or only its metadata                                    |
 | `POST /api/saves/:game`               | Upload `{ baseRevision, hash, data, modifiedAt, deviceId, mode }` |
 | `GET /api/saves/:game/history`        | Kept versions                                                     |
@@ -301,6 +328,22 @@ uuid from the request.
 | `POST /api/saves/:game/import-legacy` | First save from the legacy backup `{ keys }`                      |
 | `POST /api/saves-socket-token`        | Token for `saves_subscribe`                                       |
 | `GET /api/saves-keys`                 | Learned storage names per game (no session needed)                |
+
+`/api/saves-sync` takes `{ deviceId, mode, games: [entry] }`, at most 500
+entries, and answers a result per entry, in order; an entry's failure (`result:
+"error"` with `status`, `error`, `message`) is only its own. Entries:
+
+- `{ gameId, op: "sync", baseRevision, hash, data, modifiedAt }`: an upload,
+  answered as `POST /api/saves/:game` is.
+- `{ gameId, op: "sync", baseRevision, hash, pull, legacyKeys? }`: what the
+  cloud has (`result: "current"` or `"none"`), with its `data` when `pull` is
+  set and the cloud's save is not the one the device has. `legacyKeys` imports
+  from the legacy backup when the cloud has nothing (`legacy` says how it went).
+- `{ gameId, op: "get" }`: the cloud's save with its data.
+- `{ gameId, op: "backup", hash, data }`: as `POST /api/saves/:game/backup`.
+
+The single-game routes stay for history, restoring a version, and older
+engines still cached in browsers.
 
 ## Legacy backups
 
@@ -312,7 +355,7 @@ uuid from the request.
   backup for games with registry `keys`, only where the account has none.
 - On a device, a game with no cloud save asks the server to import it from the
   legacy backup with the keys the device has seen the game use
-  (`import-legacy`), once per new set of keys.
+  (`legacyKeys` in its sync entry), once per new set of keys.
 - Imported saves carry the oldest possible time, so a device's own newer copy
   wins against them, and the device's copy is offered to the server before any
   restore overwrites it.

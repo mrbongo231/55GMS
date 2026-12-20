@@ -53,7 +53,8 @@ function cookieOptions(req) {
   return {
     httpOnly: true,
     sameSite: "strict",
-    secure: req.secure || req.headers["x-forwarded-proto"] === "https",
+    secure:
+      req.protocol === "https" || req.headers["x-forwarded-proto"] === "https",
     path: "/api",
   };
 }
@@ -66,9 +67,9 @@ export function setSessionCookie(req, res, uuid) {
   if (!secret) return null;
 
   const token = createSessionToken(uuid, secret);
-  res.cookie(SESSION_COOKIE, token, {
+  res.setCookie(SESSION_COOKIE, token, {
     ...cookieOptions(req),
-    maxAge: SESSION_TTL_MS,
+    maxAge: SESSION_TTL_MS / 1000,
   });
   return token;
 }
@@ -108,18 +109,29 @@ export function renewSessionCookie(req, res, now = Date.now()) {
   if (!session?.uuid) return;
   if (session.exp - now > SESSION_TTL_MS - SESSION_RENEW_AFTER_MS) return;
   const token = setSessionCookie(req, res, session.uuid);
-  if (token) res.set(SESSION_HEADER, token);
+  if (token) res.header(SESSION_HEADER, token);
 }
+
+// The scope of the token chat's sockets sign in with.
+export const CHAT_SOCKET_SCOPE = "chat";
 
 // A short-lived token naming an account for one purpose, such as joining
 // that account's cloud save notifications over Socket.IO, whose handshake
 // does not carry the /api session cookie. Null while ADMIN_TOKEN_SECRET is
 // unset.
-export function createScopedToken(uuid, scope, ttlMs, now = Date.now()) {
+// claims: extra fields for a client that reads the payload (1v1.lol 4.46
+// reads its login token as a JWT); they cannot replace uuid, scope or exp.
+export function createScopedToken(
+  uuid,
+  scope,
+  ttlMs,
+  now = Date.now(),
+  claims = {},
+) {
   const secret = process.env.ADMIN_TOKEN_SECRET;
   if (!secret) return null;
   const payload = Buffer.from(
-    JSON.stringify({ uuid, scope, exp: now + ttlMs }),
+    JSON.stringify({ ...claims, uuid, scope, exp: now + ttlMs }),
   ).toString("base64url");
   return `${payload}.${sign(payload, `${scope}:${secret}`)}`;
 }

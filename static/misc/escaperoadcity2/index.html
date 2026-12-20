@@ -2,8 +2,15 @@
 
 <head>
   <script src="/assets/js/save-agent.js?v=4"></script>
-    <script src="/assets/js/loader-ui.js?v=5gz9swuael"></script>
-    <script src="/assets/js/game-loader.js?v=5gz9swuael" data-title="Escape Road City 2"></script>
+  <script
+    src="https://cdn.jsdelivr.net/gh/55gms/gms-ads@b995962daa60e71ea2ab3bdaf6e10f8c6853a7fe/embed/dist/sdk.min.js"
+    integrity="sha384-TshTwF2bDJgpoZFNenR6Wn1Ldh7BMyNG42LqxG2OTTuBEUk0+Nabn9pIPCWz5AIT"
+    crossorigin="anonymous"
+    data-game-id="escaperoadcity2"
+    data-compat=""
+  ></script>
+    <script src="/assets/js/loader-ui.js?v=5ihzga0k8a"></script>
+    <script src="/assets/js/game-loader.js?v=5ihzga0k8a" data-title="Escape Road City 2"></script>
     <script>
       GameLoader.unity([
         ["Build/escape-road-city-2-v25022604.data.unityweb", 20115961],
@@ -11,7 +18,26 @@
         ["Build/escape-road-city-2-v25022604.wasm.unityweb", 10790281],
       ]);
     </script>
-    <base href="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/escaperoad2city/">
+    <script>
+      // The engine loads AZ Games' SDK from games.azgame.io, for their ads and
+      // a list of allowed sites that does not have 55GMS. We have permission to
+      // host the game and it runs without the SDK, so it gets the empty
+      // gmsoftsdk_v5.js in its own folder instead.
+      (function () {
+        var src = Object.getOwnPropertyDescriptor(
+          HTMLScriptElement.prototype,
+          "src",
+        );
+        Object.defineProperty(HTMLScriptElement.prototype, "src", {
+          ...src,
+          set(value) {
+            var sdk = /\/gmsoftsdk_v5\.js$/.test(String(value));
+            src.set.call(this, sdk ? "gmsoftsdk_v5.js" : value);
+          },
+        });
+      })();
+    </script>
+    <base href="https://cdn.jsdelivr.net/gh/55gms/assets@93660fe9a425afe4366f71a24c2b92b1c37f832d/misc/escaperoadcity2/">
     <meta charset="utf-8" />
     <title>Escape Road</title>
     <style>
@@ -58,17 +84,6 @@
     </script>
 
     <script>
-        window.fileMergerConfig = {
-            files: [
-                { name: 'escape-road-city-2-v25022604.data.unityweb', parts: 2 },
-            ],
-            basePath: 'Build/',
-            debug: true
-        };
-    </script>
-
-    <!--cript src="https://cdn.jsdelivr.net/gh/bubbls/UGS-Assets@main/merge.js"></script-->
-    <script>
         var canvas = document.getElementById("unity-canvas");
         var container = document.getElementById("gameContainer");
 
@@ -82,7 +97,7 @@
             productName: "Tung Sahur Horror",
             productVersion: "25051505",
             pubId: "",
-            gameId: "tung-sahur-horror",
+            gameId: "escape-road-city-2",
             enableMoreGame: "yes",
             enablePromotion: true,
             eventLog: false

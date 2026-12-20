@@ -31,3 +31,17 @@ static/misc/**
 # Handle migration inputs and reports (scripts/migrate-handles.js)
 signup-order.txt
 handle-migration-report.csv
+
+# macOS Finder metadata
+.DS_Store
+
+# Cached Krillion days (services/krillion.js)
+.krillion-cache/
+
+# yt-dlp for the music player (scripts/setup-yt-dlp.js)
+bin/yt-dlp
+www.youtube.com_cookies.txt
+youtube-cookies.txt
+
+# Popular music kept on disk (services/music/store.js)
+.music-cache/

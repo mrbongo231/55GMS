@@ -2,15 +2,22 @@
 <html>
   <head>
   <script src="/assets/js/save-agent.js?v=4"></script>
-<script src="/assets/js/loader-ui.js?v=5gz9swuael"></script>
-<script src="/assets/js/game-loader.js?v=5gz9swuael" data-title="Turbo Moto Racer"></script>
+  <script
+    src="https://cdn.jsdelivr.net/gh/55gms/gms-ads@b995962daa60e71ea2ab3bdaf6e10f8c6853a7fe/embed/dist/sdk.min.js"
+    integrity="sha384-TshTwF2bDJgpoZFNenR6Wn1Ldh7BMyNG42LqxG2OTTuBEUk0+Nabn9pIPCWz5AIT"
+    crossorigin="anonymous"
+    data-game-id="turbo-moto-racer"
+    data-compat="poki"
+  ></script>
+<script src="/assets/js/loader-ui.js?v=5ihzga0k8a"></script>
+<script src="/assets/js/game-loader.js?v=5ihzga0k8a" data-title="Turbo Moto Racer"></script>
 <script>
   GameLoader.unity([
 
   ]);
   GameLoader.expect(109608764);
 </script>
-<script src="/assets/js/game-parts.js?v=3"></script>
+<script src="/assets/js/game-parts.js?v=6"></script>
 <base href="https://cdn.jsdelivr.net/gh/55gms/assets@e6dafba78d77deea9bf03d88e4d94efec394ef58/misc/turbo-moto-racer/">
 <script>
   GameParts.serve({
@@ -93,7 +100,9 @@
     // };
     window.origBlob = window.Blob;
     window.Blob = function (array, options) {
-      if (array[1] instanceof Uint8Array) {
+      // Only the framework script UnityLoader wraps; binary files the page
+      // joins from parts are Blobs too and must pass through untouched.
+      if (options && /javascript/.test(options.type) && array[1] instanceof Uint8Array) {
         array[1] = new TextDecoder("utf-8").decode(array[1]).replace(/window\.top\.location\.href|window\.location\.href|document\.referrer|document\.URL/g, '"https://storage.y8.com/"');
       }
       return new window.origBlob(array, options);

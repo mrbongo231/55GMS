@@ -3,7 +3,9 @@
   const DOCK_KEY = "55gms:browser:dock";
   const BOOKMARKS_KEY = "55gms:browser:bookmarks";
   const MAX_CLOSED = 15;
-  const SEARCH_URL = "https://duckduckgo.com/?q=";
+  // DuckDuckGo answers the server's address with its bot challenge, which left
+  // searches blank. hiring.js and sj/index.js search with the same engine.
+  const SEARCH_URL = "https://www.bing.com/search?q=";
   const NEW_TAB_TITLE = "New Tab";
   const NEW_TAB_ICON = "/img/favicon.ico";
   const IS_MAC = /Mac|iPhone|iPad/.test(
@@ -38,7 +40,7 @@
     },
     {
       title: "now.gg",
-      url: "https://nowgg.lol",
+      url: "https://now.gg",
       img: "/img/shortcuts/nowgg.webp",
     },
     {
@@ -179,7 +181,7 @@
 
   function createTabNode(tab) {
     const node = document.createElement("div");
-    node.className = "yaioh9w aihfic";
+    node.className = "yaioh9w";
     node.id = "tab-" + tab.id;
     node.setAttribute("role", "tab");
     node.setAttribute("aria-selected", "false");
@@ -194,12 +196,6 @@
       <button class="kvsxy3x" type="button" aria-label="Close tab" tabindex="-1">
         <svg class="qapv7vq" aria-hidden="true"><use href="#i-x" /></svg>
       </button>`;
-    node.addEventListener(
-      "animationend",
-      () => node.classList.remove("aihfic"),
-      { once: true },
-    );
-
     node.querySelector(".azbweq").addEventListener("error", (e) => {
       if (e.currentTarget.dataset.src)
         tab.failedIcons.add(e.currentTarget.dataset.src);
@@ -338,6 +334,7 @@
     activate = true,
     index = tabs.length,
     pinned = false,
+    animate = activate,
   } = {}) {
     const tab = {
       id: String(nextId++),
@@ -355,12 +352,35 @@
       node: null,
     };
     tab.node = createTabNode(tab);
+    const shouldAnimate =
+      animate && !window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    if (shouldAnimate) {
+      tab.node.classList.add("gms-tab-motion", "gms-tab-collapsed");
+    }
+
     const pinCount = tabs.filter((t) => t.pinned).length;
     index = tab.pinned ? Math.min(index, pinCount) : Math.max(index, pinCount);
     tabs.splice(index, 0, tab);
-    el.tabs.insertBefore(tab.node, el.tabs.children[index] || null);
+    el.tabs.insertBefore(tab.node, tabs[index + 1]?.node || null);
     renderTab(tab);
     if (activate) activateTab(tab.id);
+
+    if (shouldAnimate) {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          if (!tab.node.isConnected) return;
+          tab.node.classList.remove("gms-tab-collapsed");
+          setTimeout(() => {
+            tab.node.classList.remove("gms-tab-motion");
+            if (getTab(tab.id) && activeId === tab.id) {
+              scrollTabIntoView(tab);
+            }
+          }, 280);
+        });
+      });
+    }
+
     saveSession();
     return tab;
   }
@@ -435,7 +455,16 @@
       });
       if (closedTabs.length > MAX_CLOSED) closedTabs.shift();
     }
-    tab.node.remove();
+
+    // Update the app immediately, but animate the tab before removing its DOM.
+    tab.node.setAttribute("aria-selected", "false");
+    tab.node.setAttribute("aria-hidden", "true");
+    tab.node.inert = true;
+    tab.node.classList.add("gms-tab-motion", "gms-tab-collapsed");
+    const reducedMotion = window.matchMedia(
+      "(prefers-reduced-motion: reduce)",
+    ).matches;
+    setTimeout(() => tab.node.remove(), reducedMotion ? 0 : 290);
     if (tab.iframe) tab.iframe.remove();
 
     if (tabs.length === 0) {
@@ -1319,6 +1348,12 @@
         action: () => moveTab(tab, index + 1),
       },
       {
+        label: "Refresh tab",
+        icon: "rotate",
+        enabled: !!tab.url,
+        action: () => reloadTab(tab),
+      },
+      {
         label: tab.pinned ? "Unpin tab" : "Pin tab",
         icon: "pin",
         enabled: true,
@@ -1359,7 +1394,7 @@
         "http://www.w3.org/2000/svg",
         "svg",
       );
-      icon.setAttribute("class", "icon");
+      icon.setAttribute("class", "qapv7vq");
       icon.setAttribute("aria-hidden", "true");
       const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
       use.setAttribute("href", "#i-" + entry.icon);

@@ -1,13 +1,13 @@
-/* Premium page. Sits on top of profile.css and uses its tokens. */
-
 .premium-header {
   margin-bottom: 32px;
   text-align: center;
 }
 
 .premium-mark {
+  display: block;
   width: 40px;
   height: 40px;
+  margin: 0 auto;
   border-radius: 10px;
 }
 
@@ -16,6 +16,41 @@
   font-size: 1.75rem;
   font-weight: 600;
   letter-spacing: -0.025em;
+  display: inline-block;
+  color: transparent;
+  background: linear-gradient(
+    110deg,
+    var(--p-text) 0%,
+    var(--p-text) 40%,
+    #ffe9a6 48%,
+    #ffffff 50%,
+    #ffe9a6 52%,
+    var(--p-text) 60%,
+    var(--p-text) 100%
+  );
+  background-size: 250% 100%;
+  background-position: 100% 0;
+  -webkit-background-clip: text;
+  background-clip: text;
+  animation: premiumShine 2s ease-in-out infinite;
+}
+
+@keyframes premiumShine {
+  0%, 10% {
+    background-position: 100% 0;
+  }
+
+  65%, 100% {
+    background-position: 0% 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-header h1 {
+    animation: none;
+    color: var(--p-text);
+    background: none;
+  }
 }
 
 .premium-header p {
@@ -131,8 +166,6 @@
   }
 }
 
-/* Buttons that are links, and buttons hidden with the hidden attribute
-   (.p-btn sets display, which would otherwise win over it). */
 .p-btn[hidden] {
   display: none;
 }
@@ -146,4 +179,64 @@ a.p-btn:hover {
 a.p-btn-primary,
 a.p-btn-primary:hover {
   color: var(--p-on-text);
+}
+
+@property --yearly-shine-angle {
+  syntax: "<angle>";
+  inherits: false;
+  initial-value: 0deg;
+}
+
+.premium-plan--best {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+}
+
+.premium-plan--best::before,
+.premium-plan--best::after {
+  content: "";
+  position: absolute;
+  inset: -1px;
+  border-radius: inherit;
+  pointer-events: none;
+  z-index: 1;
+  background: conic-gradient(
+    from var(--yearly-shine-angle),
+    transparent 0deg,
+    transparent 294deg,
+    rgba(237, 171, 61, 0.13) 310deg,
+    #e9ac43 323deg,
+    #fff5c2 336deg,
+    #f5c866 347deg,
+    transparent 360deg
+  );
+  -webkit-mask: linear-gradient(#000 0 0) content-box,
+    linear-gradient(#000 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  animation: yearlyGoldShine 3.2s linear infinite;
+}
+
+.premium-plan--best::before {
+  padding: 2px;
+}
+
+.premium-plan--best::after {
+  padding: 3px;
+  filter: blur(4px);
+  opacity: 0.45;
+}
+
+@keyframes yearlyGoldShine {
+  to {
+    --yearly-shine-angle: 360deg;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premium-plan--best::before,
+  .premium-plan--best::after {
+    animation: none;
+  }
 }
