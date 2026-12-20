@@ -142,14 +142,14 @@ The navbar gets a Music link on every page (`static/*.html`, `misc/play/index.ht
 
 New tables (created by `setup-db.js` and a safe-to-rerun `scripts/add-music-library.js`, schema in `services/music/librarySchema.js`):
 
-| Table | Holds |
-| --- | --- |
-| `music_playlists` | `id` (uuid), `user_uuid`, `name`, `position`, `source_id` (old player id, for an import that's safe to re-run), `created_at`, `updated_at` |
-| `music_playlist_tracks` | `playlist_id`, `position`, `track_id`, `snapshot` (jsonb), `added_at`, `missing` (bool, for unmatched imports) |
-| `music_likes` | `user_uuid`, `track_id`, `snapshot`, `liked_at` |
-| `music_saved_albums` | `user_uuid`, `album_id`, `snapshot`, `saved_at` |
-| `music_followed_artists` | `user_uuid`, `artist_id`, `snapshot`, `followed_at` |
-| `music_history` | `user_uuid`, `track_id`, `snapshot`, `played_at` (keep the last 200 per account) |
+| Table                    | Holds                                                                                                                                      |
+| ------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| `music_playlists`        | `id` (uuid), `user_uuid`, `name`, `position`, `source_id` (old player id, for an import that's safe to re-run), `created_at`, `updated_at` |
+| `music_playlist_tracks`  | `playlist_id`, `position`, `track_id`, `snapshot` (jsonb), `added_at`, `missing` (bool, for unmatched imports)                             |
+| `music_likes`            | `user_uuid`, `track_id`, `snapshot`, `liked_at`                                                                                            |
+| `music_saved_albums`     | `user_uuid`, `album_id`, `snapshot`, `saved_at`                                                                                            |
+| `music_followed_artists` | `user_uuid`, `artist_id`, `snapshot`, `followed_at`                                                                                        |
+| `music_history`          | `user_uuid`, `track_id`, `snapshot`, `played_at` (keep the last 200 per account)                                                           |
 
 A **snapshot** is the track object (id, title, artist, artists, album, albumId, duration, cover, explicit), so a list renders with no per-song lookups.
 

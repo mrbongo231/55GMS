@@ -39,9 +39,11 @@
 ### Task 1: Prefer the song version of every track
 
 **Files:**
+
 - Modify: `services/music/ytmusic.js` (`normaliseTrack`, `search`, `chart`, `recommendations`, `artist`)
 
 **Interfaces:**
+
 - Produces: `normaliseTrack(item, extra)` adds `videoType: "song" | "video"`. Also `export async function preferSongs(tracks: Track[]): Promise<Track[]>`, which swaps each `videoType === "video"` track for its song counterpart where one exists, keeps order, and drops duplicates by id.
 - Produces: `async function songCounterpart(videoId): Promise<Track|null>`, disk-cached with `kept("counterpart:<id>", 30 days)`.
 
@@ -54,10 +56,12 @@
 ### Task 2: Catalogue lookups (Deezer, then MusicBrainz)
 
 **Files:**
+
 - Create: `services/music/catalog.js`
 - Modify: `services/music/ytmusic.js` (enrich normalised tracks), `docs/music.md`
 
 **Interfaces:**
+
 - Produces: `export async function deezerSearch(query: string, limit = 10): Promise<CatalogTrack[]>`
 - Produces: `export async function matchTrack({title, artist, duration, isrc}): Promise<CatalogTrack|null>`
 - Produces: `export async function albumArtUrl({artist, album}): Promise<string|null>` (1000px or larger)
@@ -72,10 +76,12 @@
 ### Task 3: Public covers by id, saved on disk
 
 **Files:**
+
 - Create: `services/music/covers.js`
 - Modify: `routes/music.js` (new route), `services/music/ytmusic.js` (`normaliseTrack`/`Album`/`Artist` emit new URLs), `index.js` (Bunny public caching for `/api/music/cover/`), `static/assets/js/script.js` (shared-route regex gets `cover`), `package.json` (`sharp`), `docs/music.md`
 
 **Interfaces:**
+
 - Produces: `export function coverPaths(kind: "album"|"track"|"artist", id: string): {cover: string, art: string, big: string}`, giving `/api/music/cover/<kind>/<id>/300.jpg`, `/544.jpg` and `/1000.jpg`.
 - Produces: `export function rememberSource(kind, id, upstreamUrl): void`. It's called during normalisation, and writes `store.writeJson("cover-src:<kind>:<id>", {url}, {played:false})` once per id per worker.
 - Produces: `export async function sendCover(req, res, kind, id, size): Promise<void>`
@@ -91,10 +97,12 @@
 ### Task 4: Search that finds the song people mean
 
 **Files:**
+
 - Create: `services/music/search.js`
 - Modify: `routes/music.js` (new `/search/:q`; old forms kept for the old player), `docs/music.md`
 
 **Interfaces:**
+
 - Produces: `export function normaliseQuery(q: string): string` (NFC → lowercase → trim → collapse whitespace → at most 200 chars)
 - Produces: `export async function searchAll(q: string): Promise<{top: {type: "track"|"album"|"artist", item}, tracks: Track[], albums: Album[], artists: Artist[]}>`
 - Route: `GET /api/music/search/:q`, where `:q` is the base64url of `normaliseQuery(q)`, with `data` preHandler and `public` 30 min. If the decoded query isn't already normalised, it answers `301` to the normalised path.
@@ -115,10 +123,12 @@
 ### Task 5: Synced lyrics
 
 **Files:**
+
 - Create: `services/music/lyrics.js`
 - Modify: `routes/music.js` (`/lyrics/:id` answers the new shape), `services/music/ytmusic.js` (`lyrics` becomes the plain fallback), `docs/music.md`
 
 **Interfaces:**
+
 - Produces: `export async function lyricsFor(id): Promise<{synced: {time: number, text: string}[] | null, plain: string | null, source: "lrclib"|"youtube"|null}>`
 - Produces: `export function parseLrc(text): {time, text}[]` (`time` in seconds, sorted, blank lines kept as `""`)
 
@@ -129,9 +139,11 @@
 ### Task 6: Explore and YouTube Music playlists
 
 **Files:**
+
 - Modify: `services/music/ytmusic.js`, `routes/music.js`, `docs/music.md`
 
 **Interfaces:**
+
 - Route `GET /api/music/explore` → `{categories: [{title, params, color}]}`, `data`, public 6h.
 - Route `GET /api/music/explore/:params` → `{title, playlists: [{id, title, subtitle, cover, art}]}`, public 6h.
 - Route `GET /api/music/playlists/:id` (YouTube Music playlist `VL…`/`PL…`/`RDCLAK…` ids) → `{playlist: {id, title, subtitle, cover, art}, tracks}`, public 6h. Tracks go through `preferSongs`.
@@ -147,10 +159,12 @@
 ### Task 1: Tables and the feature switch
 
 **Files:**
+
 - Create: `services/music/librarySchema.js`, `scripts/add-music-library.js`
 - Modify: `setup-db.js`, `utils/features.js`, `index.js`, `CLAUDE.md` (commands + backend table)
 
 **Interfaces:**
+
 - Produces: `MUSIC_LIBRARY_SCHEMA: string[]`, `ensureMusicLibrarySchema(sequelize)` (same advisory-lock pattern as `services/digdigSchema.js`, with its own lock number).
 - Produces: `features.music`, true when the Postgres account backend is on and `ADMIN_TOKEN_SECRET` is set. `configuredFeatures()` reports it, so the build can drop links.
 
@@ -162,10 +176,12 @@
 ### Task 2: Library service and routes
 
 **Files:**
+
 - Create: `services/music/library.js`, `routes/musicLibrary.js`
 - Modify: `services/music/store.js` (`markPermanent`), `docs/music.md`
 
 **Interfaces:**
+
 - `store.markPermanent(kind: "audio"|"art"|"meta", name: string): Promise<void>`
 - `library.summary(uuid) → {playlists: [{id, name, count, covers: string[≤4], updatedAt}], liked: {count}, albums: number, artists: number}`
 - `library.getPlaylist(uuid, id) → {playlist: {id, name, count, covers, updatedAt}, tracks: [{position, track, addedAt, missing}]}`
@@ -181,9 +197,11 @@
 ### Task 3: Import from the old player, and mixes
 
 **Files:**
+
 - Modify: `services/music/library.js`, `routes/musicLibrary.js`, `docs/music.md`
 
 **Interfaces:**
+
 - `POST /import/playlist` body `{sourceId, name, tracks: LegacyTrack[]}` (at most 5,000) → `{id, matched, missing}`. Running it again with the same `sourceId` returns the existing playlist unchanged.
 - `POST /import/recent` body `{albums: [], artists: []}` → `{albums: n, artists: n}`
 - `GET /mixes` → `{mixes: [{id: <seed track id>, title: "<Artist> Mix", artists: string[≤3], cover}]}` (at most 5, from the top artists in the last 200 history rows, seeded with that artist's most-played track)
@@ -200,10 +218,12 @@
 ### Task 1: Split `script.js` into once-only and per-page work, and make page scripts safe to re-run
 
 **Files:**
+
 - Modify: `static/assets/js/script.js`, `static/assets/js/games.js`, `static/assets/js/chat.js`, plus any script found in Step 1
 - Modify: `CLAUDE.md` (frontend notes)
 
 **Interfaces:**
+
 - Produces: global `function gmsPageReady()`. It runs everything `script.js` does per page: the `DOMContentLoaded` handlers at `script.js:156` and `:179`, `loadAds`'s slot fill, `startCloudSaves`'s `load` work and `refreshPremium`'s DOM updates. Called once on the first `DOMContentLoaded`, and by `swap.js` after each swap. Running it twice on one page must be harmless.
 - Produces: `window.GMSPage = { onLeave(fn) }`, a stub that stores callbacks until `swap.js` takes over.
 
@@ -216,9 +236,11 @@
 ### Task 2: `swap.js`
 
 **Files:**
+
 - Create: `static/assets/js/swap.js`
 
 **Interfaces:**
+
 - Produces: `window.GMSSwap = { go(url: string, {replace?: boolean}): Promise<void>, native: {setTimeout, setInterval, clearTimeout, clearInterval, requestAnimationFrame, addEventListener: (target, type, fn, opts) => void}, music(): Promise<GMSMusic>, isSwapPage(url): boolean }`
 - Produces: `window.GMSPage.onLeave(fn)` (it replaces the stub and adopts the stored callbacks).
 - Produces: the event `window.dispatchEvent(new CustomEvent("gms:swap", {detail: {url}}))` after each swap.
@@ -234,9 +256,11 @@
 ### Task 3: Wire `swap.js` into every page, and fix the ads and apps
 
 **Files:**
+
 - Modify: every swap page in `static/*.html`, `static/misc/play/index.html` (bump its `?v=`), `static/misc/media/movie.html`, `static/misc/media/tv.html`, `static/assets/js/apps.js`, `script.js` (ads refill inside `gmsPageReady`), `CLAUDE.md`, `docs/deploy.md` if it lists page scripts
 
 **Interfaces:**
+
 - Consumes: `GMSSwap.go`, `gmsPageReady`.
 
 - [ ] **Step 1:** Add `<script src="/assets/js/swap.js?v=1"></script>` right after `script.js` in each swap page. Excluded pages don't get it.
@@ -257,9 +281,11 @@
 ### Task 1: `music-player.js`
 
 **Files:**
+
 - Create: `static/assets/js/music-player.js`, `static/assets/js/music-api.js`
 
 **Interfaces:**
+
 - `music-api.js` exports `api(path, opts?)` (a fetch to `/api/music/…` that throws `{status, error}`; the `X-GMS-Session` header comes from the `script.js` wrapper), plus `searchPath(q)`, which applies the same normalising rule as the server and encodes base64url.
 - `music-player.js` exports and sets `window.GMSMusic`:
   - `play(tracks: Track[], index = 0, context?: {type: "playlist"|"album"|"artist"|"liked"|"search"|"mix"|"chart", id?, title?})`
@@ -277,10 +303,12 @@
 ### Task 2: Floating player and lyrics view
 
 **Files:**
+
 - Create: `static/assets/js/music-mini.js`, `static/assets/js/music-lyrics.js`, `static/assets/css/music-player.css`
 - Modify: `swap.js` (after `GMSSwap.music()` resolves, import `music-mini.js?v=1`; keep `music-player.css` as a shared style)
 
 **Interfaces:**
+
 - `music-mini.js` exports `mountMini(music: GMSMusic)`, which appends `#gms-mini` to `<body>`. It is hidden on `/music*` (the page has the full bar) and while `document.fullscreenElement` is set. Collapsed state is kept in `localStorage["gms-mini-collapsed"]`.
 - `music-lyrics.js` exports `openLyrics(music)` and `closeLyrics()`. `Escape` and the chevron close it. It shows the Up next tab (the queue from `index+1`), Similar (`recommendations/<id>`) and Lyrics.
 
@@ -296,6 +324,7 @@
 ### Task 1: Route, navbar link, feature gating
 
 **Files:**
+
 - Create: `static/music.html` (shell only: navbar, `<main id="music">`)
 - Modify: `index.js` (page routes `/music` and `/music/*` → `music.html`; redirect to `/` when `features.music` is off, the way `disabledPageRedirect` works), `scripts/build/html.js` (drop `a[href="/music"]` when music is off, like `/chat`), every page with a navbar (insert `<a href="/music"><i class="fa-solid fa-music">&nbsp;</i>Music</a>` after Apps), `swap.js` `SWAP_PATHS` already has `/music`
 - [ ] **Step 1:** Make the changes. The navbar on `misc/play/index.html` and `misc/media/*.html` gets the link too, with their `?v=` bumped.
@@ -305,10 +334,12 @@
 ### Task 2: Layout, router and views
 
 **Files:**
+
 - Create: `static/assets/css/music.css`, `static/assets/js/music-app.js`, `static/assets/js/music-views.js`, `static/assets/js/music-bar.js`
 - Modify: `static/music.html`
 
 **Interfaces:**
+
 - `music-app.js`: `route(path)` for `/music`, `/music/explore`, `/music/explore/<params>`, `/music/search` (query `q` read client-side only), `/music/collection`, `/music/liked`, `/music/playlist/<id>` (account), `/music/yt/<playlistId>` (YouTube Music playlists and mixes), `/music/album/<id>`, `/music/artist/<id>`. Internal links use `history.pushState` with `{gmsSwap: true}` so `swap.js`'s `popstate` handler hands `/music*` URLs to `route` instead of swapping (add that branch in `swap.js`).
 - `music-views.js`: one render function per view, `(el, params) → Promise<void>`, built from small helpers `trackRow(track, i, ctx)`, `card(item)`, `quickTile(item)`, `section(title, viewAllHref, children)`.
 - `music-bar.js`: `mountBar(el, music)`, the full bar to the spec.
@@ -327,6 +358,7 @@
 ### Task 3: Editing, likes, menus
 
 **Files:**
+
 - Modify: `music-views.js`, `music-app.js`, `music.css`
 - [ ] **Step 1:** Add: ＋ to create a playlist (inline name field); rename and delete from the playlist's ⋯ menu; the ⋯ menu on a song (Play next, Add to queue, Add to playlist ›, Go to album, Go to artist, Like/Unlike); drag to reorder in your own playlists (`PATCH /order`); ♡ on rows, the bar and the mini player (`PUT/DELETE /liked`); Save album and Follow artist buttons. All of these update optimistically and roll back with a small toast on error. Missing imported songs show greyed out with "Not found" and don't play.
 - [ ] **Step 2: Check by hand.** Every action survives a reload and shows up on a second browser signed into the same account.
@@ -335,6 +367,7 @@
 ### Task 4: Import and retire the old player
 
 **Files:**
+
 - Modify: `music-app.js` (import on first signed-in load), `static/misc/musicplayer/index.html` (replace it with a redirect page to `/music` that keeps `localStorage` untouched), the Apps catalogue entry for Music (`static/assets/json/…`, url `/music`), `docs/music.md`, `CLAUDE.md`
 - [ ] **Step 1:** On first load signed in, if `localStorage["gms-music-imported"]` is unset and `monochrome-playlists` or `monochrome-recent-activity` has entries, post each playlist to `/import/playlist` one at a time, then `/import/recent`. Show progress ("Bringing over your playlists… 3 of 7") in the sidebar, then set `gms-music-imported` to the date. Leave the old keys alone.
 - [ ] **Step 2: Check.** In a browser with old player playlists (seed `monochrome-playlists` by hand from a real export), open `/music`: they appear in the sidebar with the right names and counts, and unmatched songs are greyed out. A reload doesn't import again. `/misc/musicplayer/` lands on `/music`.
